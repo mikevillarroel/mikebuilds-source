@@ -30,7 +30,7 @@ SAFETY RULES (do not weaken):
   strictly NEWER than the catalog's versions[0].version. If upstream is
   older, the script warns and skips.
 - The catalog file is rewritten in its exact current serialization
-  (json.dumps indent=1, ensure_ascii=False, trailing newline) so diffs
+  (json.dumps indent=2, ensure_ascii=False, trailing newline) so diffs
   stay minimal, and written atomically (temp file + rename).
 
 Usage:
@@ -233,7 +233,7 @@ def main():
             changed = True
 
     if apply and changed:
-        out = json.dumps(catalog, indent=1, ensure_ascii=False) + "\n"
+        out = json.dumps(catalog, indent=2, ensure_ascii=False) + "\n"
         tmp = CATALOG_PATH + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
             f.write(out)

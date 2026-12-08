@@ -344,6 +344,13 @@
       "category": "social",
       "versions": [
         {
+          "version": "26.47.74",
+          "date": "2026-12-07",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928953-tha6k/net.whatsapp.WhatsApp_26.47.74_watusi_1.2_sl.ipa",
+          "size": 195830822,
+          "localizedDescription": "Watusi 1.2 — bug fixes and compatibility updates for 26.47."
+        },
+        {
           "version": "26.46.74",
           "date": "2026-11-29",
           "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432416-q0tuh/net.whatsapp.WhatsApp_26.46.74_watusi_1.1_sl.ipa",
@@ -400,6 +407,14 @@
       "tintColor": "#e62117",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "21.49.5",
+          "date": "2026-12-08",
+          "downloadURL": "https://api.cercube.com/download/sideload/f0ab5a79",
+          "size": 137558966,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Cercube 6.7.0 — adds an icon-only option for the bottom tab bar."
+        },
         {
           "version": "21.46.3",
           "date": "2026-11-22",

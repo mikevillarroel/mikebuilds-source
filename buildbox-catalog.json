@@ -301,6 +301,13 @@
       "category": "social",
       "versions": [
         {
+          "version": "458.0.0",
+          "date": "2026-12-10",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-m8r8k/com.burbn.instagram_458.0.0_regram_7.4_sl.ipa",
+          "size": 401075017,
+          "localizedDescription": "ReGram 7.4 — bug fixes and compatibility updates for IG 458."
+        },
+        {
           "version": "457.0.0",
           "date": "2026-11-26",
           "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795720947722-4c4dm/com.burbn.instagram_457.0.0_regram_7.2_sl.ipa",

@@ -450,6 +450,29 @@
       "appPermissions": {
         "privacy": {}
       }
+    },
+    {
+      "name": "Erosion",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "jailbreakdotparty",
+      "subtitle": "iOS customization toolbox",
+      "localizedDescription": "Customization toolbox by jailbreakdotparty. Official release, pulled directly from their GitHub. Read their README before use; an App Group capable signing identity is required.",
+      "iconURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/icons/erosion.png",
+      "tintColor": "#ff6b35",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
+          "size": 2464766,
+          "minOSVersion": "26.0",
+          "localizedDescription": "Erosion 1.0 — improved file browser, container caching, favorites, proper iPadOS support."
+        }
+      ],
+      "appPermissions": {
+        "privacy": {}
+      }
     }
   ],
   "news": []

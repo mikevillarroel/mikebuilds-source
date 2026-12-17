@@ -302,10 +302,10 @@
       "versions": [
         {
           "version": "458.0.0",
-          "date": "2026-12-10",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-m8r8k/com.burbn.instagram_458.0.0_regram_7.4_sl.ipa",
-          "size": 401075017,
-          "localizedDescription": "ReGram 7.4 — bug fixes and compatibility updates for IG 458."
+          "date": "2026-12-11",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022430-nnnv1/com.burbn.instagram_458.0.0_regram_7.4.1_sl.ipa",
+          "size": 401089219,
+          "localizedDescription": "ReGram 7.4.1 — fixed the Mark Seen eye button missing in chats with Instagram's new header (round buttons at the top)."
         },
         {
           "version": "457.0.0",
@@ -416,11 +416,11 @@
       "versions": [
         {
           "version": "21.49.5",
-          "date": "2026-12-08",
-          "downloadURL": "https://api.cercube.com/download/sideload/f0ab5a79",
-          "size": 137558966,
+          "date": "2026-12-09",
+          "downloadURL": "https://api.cercube.com/download/sideload/238cac1e",
+          "size": 137381816,
           "minOSVersion": "17.0",
-          "localizedDescription": "Cercube 6.7.0 — adds an icon-only option for the bottom tab bar."
+          "localizedDescription": "Cercube 6.8.0 — adds a Liquid Glass option for the bottom tab bar."
         },
         {
           "version": "21.46.3",

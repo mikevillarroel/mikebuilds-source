@@ -159,6 +159,23 @@ def build_version_entry(app_name, upstream_version):
     return entry
 
 
+def desired_subtitle(app_name, current_subtitle, marketing):
+    """Subtitle with the tweak (marketing) version visible on the card.
+
+    The card only shows name, base-app version (e.g. YouTube 21.49.5)
+    and subtitle — the tweak version (Cercube 6.8.0) otherwise hides in
+    the version description. Format: "{Name} {marketing} — {base}",
+    base lowercased; any previous "{Name} X.Y — " prefix is replaced.
+    """
+    base = re.sub(
+        rf"^{re.escape(app_name)} [\d.]+ — ", "", current_subtitle or ""
+    ).strip()
+    if base:
+        base = base[0].lower() + base[1:]
+        return f"{app_name} {marketing} — {base}"
+    return f"{app_name} {marketing}"
+
+
 def find_app(apps, bundle, name):
     for app in apps:
         if app.get("bundleIdentifier") == bundle and (
@@ -212,7 +229,30 @@ def main():
         marketing = up_latest.get("marketingVersion")
         mlabel = f" ({label} {marketing})" if marketing and marketing != up_version else ""
 
-        if cat_versions and not is_newer(up_version, cat_current):
+        # Keep the tweak version visible in the subtitle (see
+        # desired_subtitle). Self-healing: runs even when the version
+        # entry is already up to date, but never on an older upstream.
+        if marketing and marketing != up_version and not is_newer(cat_current, up_version):
+            want_sub = desired_subtitle(cat_app["name"], cat_app.get("subtitle"), marketing)
+            if cat_app.get("subtitle") != want_sub:
+                print(f"UPDATE {label}: subtitle -> {want_sub!r} "
+                      f"[{'updated' if apply else 'UPDATE AVAILABLE'}]")
+                if apply:
+                    cat_app["subtitle"] = want_sub
+                    changed = True
+
+        # Same base version can be re-released with a newer tweak build
+        # (e.g. Cercube 6.7.0 -> 6.8.0 both on YouTube 21.49.5, ReGram
+        # 7.4 -> 7.4.1 both on IG 458.0.0): same version but a different
+        # downloadURL means the catalog top entry is stale and must be
+        # replaced in place, not skipped as "up to date".
+        same_version_rerelease = (
+            cat_versions
+            and up_version == cat_current
+            and up_latest.get("downloadURL")
+            and up_latest["downloadURL"] != cat_versions[0].get("downloadURL")
+        )
+        if cat_versions and not is_newer(up_version, cat_current) and not same_version_rerelease:
             if up_version != cat_current:
                 print(
                     f"{label}: WARNING - upstream {up_version} is OLDER than "
@@ -229,7 +269,10 @@ def main():
             f"({entry['date']}) [{verb}]"
         )
         if apply:
-            cat_app.setdefault("versions", []).insert(0, entry)
+            if same_version_rerelease:
+                cat_app["versions"][0] = entry
+            else:
+                cat_app.setdefault("versions", []).insert(0, entry)
             changed = True
 
     if apply and changed:

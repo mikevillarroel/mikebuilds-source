@@ -57,6 +57,8 @@ OWN_BUNDLES = {
     "com.mikevillarroel.buildbox",
     "com.mikevillarroel.tendiemaker",
     "com.mikevillarroel.layers",
+    "com.mikevillarroel.decryptonite",
+    "com.mikevillarroel.tunnelspike",
 }
 
 # Catalog app -> upstream source. "name" is the upstream app's name
@@ -221,6 +223,28 @@ def main():
         if up_app is None or not up_app.get("versions"):
             print(f"{label}: WARNING - not found in upstream {url}, skipped")
             continue
+
+        # screenshotURLs: refresh from upstream when it provides them;
+        # never delete existing ones (own apps' screenshots live in
+        # screenshots/ and are not touched here at all).
+        up_shots = up_app.get("screenshotURLs")
+        if up_shots and cat_app.get("screenshotURLs") != up_shots:
+            print(f"UPDATE {label}: screenshotURLs -> {len(up_shots)} upstream "
+                  f"[{'updated' if apply else 'UPDATE AVAILABLE'}]")
+            if apply:
+                # Keep field right after iconURL for a minimal diff.
+                rebuilt = {}
+                for k, v in cat_app.items():
+                    if k == "screenshotURLs":
+                        continue
+                    rebuilt[k] = v
+                    if k == "iconURL":
+                        rebuilt["screenshotURLs"] = up_shots
+                if "screenshotURLs" not in rebuilt:
+                    rebuilt["screenshotURLs"] = up_shots
+                cat_app.clear()
+                cat_app.update(rebuilt)
+                changed = True
 
         up_latest = up_app["versions"][0]
         cat_versions = cat_app.get("versions") or []

@@ -53,6 +53,14 @@
       "subtitle": "Make .tendie live wallpapers from your own videos",
       "localizedDescription": "Turn your videos into .tendie live wallpapers right on your iPhone. Includes a built-in gallery of community tendies. Ships as an unsigned IPA - sign it with BuildBox, ESign, SideStore or AltStore. Free with a donate button.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png",
+      "screenshotURLs": [
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/1-home-preview.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/2-lock-preview.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/3-edit.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/4-crop.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/5-build.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/6-settings.jpg"
+      ],
       "tintColor": "#FDAC03",
       "category": "photo-video",
       "versions": [
@@ -179,6 +187,13 @@
       "subtitle": "Compile, sign and install iOS apps from your iPhone",
       "localizedDescription": "New: Sign with Apple ID — sign IPAs with just your Apple ID, no certificate files needed. Free Apple IDs can install their signed apps too, with the built-in Pair & LocalDev. New Remove Glass theme (on by default) with three bottom-bar styles, smaller Featured cards and uniform Sign tab pills. Plus Certificate Info and a full General Log in About. Requires iOS 18+.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
+      "screenshotURLs": [
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/1-welcome.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/2-library.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/3-sign-log.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/4-install-prompt.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/5-about.jpg"
+      ],
       "tintColor": "#2F7CF6",
       "category": "sideloading",
       "versions": [
@@ -290,6 +305,11 @@
       "subtitle": "Your own loopback tunnel on your iPhone",
       "localizedDescription": "TunnelBox creates your own loopback tunnel right on your iPhone — your phone, talking to itself, no third-party VPN app needed. One tap to start, live probe status, and a clean log you can copy. The tunnel needs a developer-certificate signature to run. Requires iOS 17+.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/tunnelbox.png",
+      "screenshotURLs": [
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tunnelbox/1-connected.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tunnelbox/2-start.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tunnelbox/3-about.jpg"
+      ],
       "tintColor": "#0A84FF",
       "category": "sideloading",
       "versions": [

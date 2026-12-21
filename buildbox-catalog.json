@@ -53,6 +53,14 @@
       "subtitle": "TendieMaker 1.1.1 — make .tendie live wallpapers from your own videos",
       "localizedDescription": "Turn your videos into .tendie live wallpapers right on your iPhone. Includes a built-in gallery of community tendies. Ships as an unsigned IPA - sign it with BuildBox, ESign, SideStore or AltStore. Free with a donate button.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png",
+      "screenshotURLs": [
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/1-home-preview.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/2-lock-preview.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/3-edit.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/4-crop.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/5-build.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/6-settings.jpg"
+      ],
       "tintColor": "#FDAC03",
       "category": "photo-video",
       "versions": [
@@ -179,6 +187,13 @@
       "subtitle": "BuildBox 2.2.0 — compile, sign and install iOS apps from your iPhone",
       "localizedDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full cycle in one app. It can also import any IPA just to sign it, and inject .deb/.zip tweak packages before signing. Ships as an unsigned IPA. Free with a donate button.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
+      "screenshotURLs": [
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/1-welcome.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/2-library.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/3-sign-log.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/4-install-prompt.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/5-about.jpg"
+      ],
       "tintColor": "#2F7CF6",
       "category": "sideloading",
       "versions": [
@@ -282,6 +297,11 @@
       "subtitle": "TunnelBox 1.0.5 — your own loopback tunnel on your iPhone",
       "localizedDescription": "TunnelBox creates your own loopback tunnel right on your iPhone — your phone, talking to itself, no third-party VPN app needed. One tap to start, live probe status, and a clean log you can copy. The tunnel needs a developer-certificate signature to run. Requires iOS 17+.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/tunnelbox.png",
+      "screenshotURLs": [
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tunnelbox/1-connected.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tunnelbox/2-start.jpg",
+        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tunnelbox/3-about.jpg"
+      ],
       "tintColor": "#0A84FF",
       "category": "sideloading",
       "versions": [
@@ -305,6 +325,16 @@
       "subtitle": "ReGram 7.4.1 — the all-in-one tweak for Instagram",
       "localizedDescription": "The all-in-one tweak for Instagram. Requires a Patreon license; delete the original Instagram before installing.",
       "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
+      "screenshotURLs": [
+        "https://fouadraheb.com/images/landing/regram/01a-profile-analyzer-dashboard.webp",
+        "https://fouadraheb.com/images/landing/regram/02b-stories-archive-insights.webp",
+        "https://fouadraheb.com/images/landing/regram/03b-profile-tracking-changes.webp",
+        "https://fouadraheb.com/images/landing/regram/09e-media-vault-list.webp",
+        "https://fouadraheb.com/images/landing/regram/11a-downloads-list.webp",
+        "https://fouadraheb.com/images/landing/regram/07b-activity-history-timeline.webp",
+        "https://fouadraheb.com/images/landing/regram/05a-follow-requests-sent.webp",
+        "https://fouadraheb.com/images/landing/regram/16a-reels-limit-usage.webp"
+      ],
       "tintColor": "#E1306C",
       "category": "social",
       "versions": [
@@ -355,6 +385,16 @@
       "subtitle": "Watusi 2.0 — the all-in-one tweak for WhatsApp",
       "localizedDescription": "The all-in-one tweak for WhatsApp. Delete the original WhatsApp before installing.",
       "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/wa.png",
+      "screenshotURLs": [
+        "https://fouadraheb.com/images/landing/watusi/02b-studio-cutout.webp",
+        "https://fouadraheb.com/images/landing/watusi/05b-call-editor.webp",
+        "https://fouadraheb.com/images/landing/watusi/07a-status-insights.webp",
+        "https://fouadraheb.com/images/landing/watusi/06-message-history.webp",
+        "https://fouadraheb.com/images/landing/watusi/04a-vault-home.webp",
+        "https://fouadraheb.com/images/landing/watusi/08b-online-timeline.webp",
+        "https://fouadraheb.com/images/landing/watusi/11a-quick-controls.webp",
+        "https://fouadraheb.com/images/landing/watusi/12a-updates-list.webp"
+      ],
       "tintColor": "#075e54",
       "category": "social",
       "versions": [

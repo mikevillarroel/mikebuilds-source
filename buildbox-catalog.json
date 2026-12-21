@@ -352,12 +352,19 @@
       "name": "Watusi",
       "bundleIdentifier": "net.whatsapp.WhatsApp",
       "developerName": "Fouad Raheb",
-      "subtitle": "Watusi 1.2 — the all-in-one tweak for WhatsApp",
+      "subtitle": "Watusi 2.0 — the all-in-one tweak for WhatsApp",
       "localizedDescription": "The all-in-one tweak for WhatsApp. Delete the original WhatsApp before installing.",
       "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/wa.png",
       "tintColor": "#075e54",
       "category": "social",
       "versions": [
+        {
+          "version": "26.49.75",
+          "date": "2026-12-20",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-ca58r/net.whatsapp.WhatsApp_26.49.75_watusi_2.0_sl.ipa",
+          "size": 213952719,
+          "localizedDescription": "Watusi 2.0 — bug fixes and compatibility updates for 26.49."
+        },
         {
           "version": "26.47.74",
           "date": "2026-12-07",
@@ -416,12 +423,20 @@
       "name": "Cercube",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Cercube",
-      "subtitle": "Cercube 6.8.0 — the all-in-one jailbreak tweak",
+      "subtitle": "Cercube 6.8.1 — the all-in-one jailbreak tweak",
       "localizedDescription": "Cache media for offline playback, use Picture in Picture and background playback, block ads, and customize your app experience. Delete the original YouTube before installing.",
       "iconURL": "https://cdn.cercube.com/assets/icon.png",
       "tintColor": "#e62117",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "21.50.4",
+          "date": "2026-12-20",
+          "downloadURL": "https://api.cercube.com/download/sideload/21b852cb",
+          "size": 138204479,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Cercube 6.8.1 — fixes Chromecast discovery and adds support for the latest app update."
+        },
         {
           "version": "21.49.5",
           "date": "2026-12-09",

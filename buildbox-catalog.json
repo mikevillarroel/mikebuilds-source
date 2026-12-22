@@ -50,7 +50,7 @@
       "name": "TendieMaker",
       "bundleIdentifier": "com.tendiemaker.app",
       "developerName": "MikeBuilds",
-      "subtitle": "TendieMaker 1.1.1 — make .tendie live wallpapers from your own videos",
+      "subtitle": "TendieMaker 1.1.2 — make .tendie live wallpapers from your own videos",
       "localizedDescription": "Turn your videos into .tendie live wallpapers right on your iPhone. Includes a built-in gallery of community tendies. Ships as an unsigned IPA - sign it with BuildBox, ESign, SideStore or AltStore. Free with a donate button.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png",
       "screenshotURLs": [

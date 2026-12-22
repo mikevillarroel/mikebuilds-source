@@ -76,7 +76,7 @@
           "version": "1.1.1",
           "date": "2026-11-28",
           "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
-          "size": 108570045,
+          "size": 108153656,
           "minOSVersion": "17.0",
           "localizedDescription": "Maintenance update."
         },
@@ -84,7 +84,7 @@
           "version": "1.1.0",
           "date": "2026-11-26",
           "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.0/TendieMaker-1.1.0.ipa",
-          "size": 108186423,
+          "size": 107773313,
           "minOSVersion": "17.0",
           "localizedDescription": "Edit Before You Build: Looks, Adjust and Text baked in, new Edit view with live phone-frame preview, flash zoom fixed, built-in tunnel + Clean Old Descriptors."
         },
@@ -317,7 +317,7 @@
           "version": "1.0.8",
           "date": "2026-12-21",
           "downloadURL": "https://github.com/mikevillarroel/tunnelbox/releases/download/v1.0.8/TunnelBox-1.0.8.ipa",
-          "size": 3406917,
+          "size": 3369190,
           "minOSVersion": "17.0",
           "localizedDescription": "1.0.8 adds Private Server — share files between iPhone and Mac on the same Wi-Fi via the TunnelBox Files folder — and Private DNS — install an AdGuard DNS profile directly in the app and check it with Verify Protection. Plus your own loopback tunnel, one tap to start, no third-party VPN needed. The tunnel needs a developer-certificate signature to run."
         }

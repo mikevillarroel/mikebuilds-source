@@ -19,13 +19,13 @@
     },
     {
       "name": "TendieMaker",
-      "bundleIdentifier": "com.mikevillarroel.tendiemaker",
+      "bundleIdentifier": "com.tendiemaker.app",
       "developerName": "MikeBuilds",
-      "version": "1.1.1",
-      "versionDate": "2026-11-28T09:31:00-05:00",
-      "versionDescription": "Maintenance update.",
-      "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
-      "localizedDescription": "Turn your videos into .tendie live wallpapers right on your iPhone. Includes a built-in gallery of community tendies. Ships as an unsigned IPA - sign it with BuildBox, ESign, SideStore or AltStore. Free with a donate button.",
+      "version": "1.1.2",
+      "versionDate": "2026-12-22",
+      "versionDescription": "Pack 4 + Gallery/Online Gallery + Passcode Keys designer. Installs as a new app (com.tendiemaker.app).",
+      "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa",
+      "localizedDescription": "Pack 4 — 10 new tendies in the Online Gallery. Gallery + Online Gallery, Passcode Keys designer, Themes/Accent/Glass, video picker from Photos or Files. NOTE: installs as a new app (new bundle ID com.tendiemaker.app) next to your previous TendieMaker.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png",
       "screenshotURLs": [
         "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/1-home-preview.jpg",
@@ -36,7 +36,7 @@
         "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/6-settings.jpg"
       ],
       "tintColor": "FDAC03",
-      "size": 108570045,
+      "size": 108613970,
       "type": 1
     },
     {

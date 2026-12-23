@@ -1,550 +1,622 @@
 {
-  "name": "MikeBuildsApps",
-  "identifier": "com.mikevillarroel.source",
-  "subtitle": "Unsigned IPAs by MikeBuilds: BuildBox, TendieMaker, Layers, Decryptonite, TunnelBox",
-  "description": "Official source for MikeBuilds apps. Every IPA ships unsigned (Sami-Wali model) - sign it with BuildBox, ESign, SideStore or AltStore. Support: Telegram t.me/MikeBuildsApp - Discord discord.gg/vjJ9rZDNsg",
-  "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/source.png",
-  "website": "https://github.com/mikevillarroel",
-  "tintColor": "#FDAC03",
-  "apps": [
+  "apps" : [
     {
-      "name": "Decryptonite",
-      "bundleIdentifier": "com.mikevillarroel.decryptonite",
-      "developerName": "MikeBuilds",
-      "subtitle": "Decryptonite 0.8.2 — download your purchased apps and decrypt them on your iPhone",
-      "localizedDescription": "Decryptonite downloads the apps you already bought on the App Store and decrypts them right on your iPhone — no computer needed. Sign in with your Apple ID, pick an app from your own library, tap Decrypt, and get a clean IPA you actually own. Requires your Apple ID with purchased apps, a pairing file, and iOS 17+. Public beta.",
-      "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/decryptonite.png",
-      "tintColor": "#178E52",
-      "category": "sideloading",
-      "versions": [
-        {
-          "version": "0.8.2",
-          "date": "2026-11-28",
-          "downloadURL": "https://github.com/mikevillarroel/decryptonite/releases/download/v0.8.2/Decryptonite-0.8.2.ipa",
-          "size": 80410003,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Maintenance update."
-        },
-        {
-          "version": "0.8.1",
-          "date": "2026-11-21",
-          "downloadURL": "https://github.com/mikevillarroel/decryptonite/releases/download/v0.8.1/Decryptonite-0.8.1.ipa",
-          "size": 78558211,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Fixes Decrypt sign-in."
-        },
-        {
-          "version": "0.8.0",
-          "date": "2026-11-17",
-          "downloadURL": "https://github.com/mikevillarroel/decryptonite/releases/download/v0.8.0/Decryptonite-0.8.0.ipa",
-          "size": 78558244,
-          "minOSVersion": "17.0",
-          "localizedDescription": "First public beta. Download your purchased App Store apps and decrypt them on your iPhone — no computer needed. Requires your Apple ID with purchased apps and a pairing file. Only works with apps you own."
+      "appPermissions" : {
+        "privacy" : {
+
         }
-      ],
-      "appPermissions": {
-        "privacy": {}
-      }
+      },
+      "bundleIdentifier" : "com.mikevillarroel.decryptonite",
+      "category" : "sideloading",
+      "developerName" : "MikeBuilds",
+      "iconURL" : "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/icons\/decryptonite.png",
+      "localizedDescription" : "Decryptonite downloads the apps you already bought on the App Store and decrypts them right on your iPhone — no computer needed. Sign in with your Apple ID, pick an app from your own library, tap Decrypt, and get a clean IPA you actually own. Requires your Apple ID with purchased apps, a pairing file, and iOS 17+. Public beta.",
+      "name" : "Decryptonite",
+      "subtitle" : "Decryptonite 0.8.2 — download your purchased apps and decrypt them on your iPhone",
+      "tintColor" : "#178E52",
+      "versions" : [
+        {
+          "date" : "2026-11-28",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/decryptonite\/releases\/download\/v0.8.2\/Decryptonite-0.8.2.ipa",
+          "localizedDescription" : "Maintenance update.",
+          "minOSVersion" : "17.0",
+          "size" : 80410003,
+          "version" : "0.8.2"
+        },
+        {
+          "date" : "2026-11-21",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/decryptonite\/releases\/download\/v0.8.1\/Decryptonite-0.8.1.ipa",
+          "localizedDescription" : "Fixes Decrypt sign-in.",
+          "minOSVersion" : "17.0",
+          "size" : 78558211,
+          "version" : "0.8.1"
+        },
+        {
+          "date" : "2026-11-17",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/decryptonite\/releases\/download\/v0.8.0\/Decryptonite-0.8.0.ipa",
+          "localizedDescription" : "First public beta. Download your purchased App Store apps and decrypt them on your iPhone — no computer needed. Requires your Apple ID with purchased apps and a pairing file. Only works with apps you own.",
+          "minOSVersion" : "17.0",
+          "size" : 78558244,
+          "version" : "0.8.0"
+        }
+      ]
     },
     {
-      "name": "TendieMaker",
-      "bundleIdentifier": "com.tendiemaker.app",
-      "developerName": "MikeBuilds",
-      "subtitle": "TendieMaker 1.1.2 — make .tendie live wallpapers from your own videos",
-      "localizedDescription": "Turn your videos into .tendie live wallpapers right on your iPhone. Includes a built-in gallery of community tendies. Ships as an unsigned IPA - sign it with BuildBox, ESign, SideStore or AltStore. Free with a donate button.",
-      "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/tendiemaker.png",
-      "screenshotURLs": [
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/1-home-preview.jpg",
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/2-lock-preview.jpg",
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/3-edit.jpg",
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/4-crop.jpg",
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/5-build.jpg",
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tendiemaker/6-settings.jpg"
-      ],
-      "tintColor": "#FDAC03",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "1.1.2",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa",
-          "size": 108613970,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Pack 4 — 10 new tendies in the Online Gallery. Gallery + Online Gallery, Passcode Keys designer, Themes/Accent/Glass, video picker from Photos or Files. NOTE: installs as a new app (new bundle ID com.tendiemaker.app) next to your previous TendieMaker."
-        },
-        {
-          "version": "1.1.1",
-          "date": "2026-11-28",
-          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
-          "size": 108153656,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Maintenance update."
-        },
-        {
-          "version": "1.1.0",
-          "date": "2026-11-26",
-          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.0/TendieMaker-1.1.0.ipa",
-          "size": 107773313,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Edit Before You Build: Looks, Adjust and Text baked in, new Edit view with live phone-frame preview, flash zoom fixed, built-in tunnel + Clean Old Descriptors."
-        },
-        {
-          "version": "1.0.11",
-          "date": "2026-11-20",
-          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.0.11/TendieMaker-1.0.11.ipa",
-          "size": 6152820,
-          "minOSVersion": "17.0",
-          "localizedDescription": "New Viewer: import folders, ZIPs and multiple files right in the app, multi-select delete, in-place playback, and bug fixes."
-        },
-        {
-          "version": "1.0.10",
-          "date": "2026-11-19",
-          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.0.10/TendieMaker-1.0.10.ipa",
-          "size": 5997865,
-          "minOSVersion": "17.0",
-          "localizedDescription": "More by MikeBuilds card in About."
-        },
-        {
-          "version": "1.0.9",
-          "date": "2026-10-30",
-          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.0.9/TendieMaker-1.0.9.ipa",
-          "size": 3697748,
-          "minOSVersion": "17.0",
-          "localizedDescription": "App icon fix."
-        },
-        {
-          "version": "1.0.8",
-          "date": "2026-10-28",
-          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.0.8/TendieMaker-1.0.8.ipa",
-          "size": 3721599,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Real preview, playback speed, and Files import."
+      "appPermissions" : {
+        "privacy" : {
+
         }
+      },
+      "bundleIdentifier" : "com.tendiemaker.app",
+      "category" : "photo-video",
+      "developerName" : "MikeBuilds",
+      "iconURL" : "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/icons\/tendiemaker.png",
+      "localizedDescription" : "Turn your videos into .tendie live wallpapers right on your iPhone. Includes a built-in gallery of community tendies. Ships as an unsigned IPA - sign it with BuildBox, ESign, SideStore or AltStore. Free with a donate button.",
+      "name" : "TendieMaker",
+      "screenshotURLs" : [
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/tendiemaker\/1-home-preview.jpg",
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/tendiemaker\/2-lock-preview.jpg",
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/tendiemaker\/3-edit.jpg",
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/tendiemaker\/4-crop.jpg",
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/tendiemaker\/5-build.jpg",
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/tendiemaker\/6-settings.jpg"
       ],
-      "appPermissions": {
-        "privacy": {}
-      }
+      "subtitle" : "TendieMaker 1.1.2 — make .tendie live wallpapers from your own videos",
+      "tintColor" : "#FDAC03",
+      "versions" : [
+        {
+          "date" : "2026-12-22",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/tendiemaker\/releases\/download\/v1.1.2\/TendieMaker-1.1.2.ipa",
+          "localizedDescription" : "Pack 4 — 10 new tendies in the Online Gallery. Gallery + Online Gallery, Passcode Keys designer, Themes\/Accent\/Glass, video picker from Photos or Files. NOTE: installs as a new app (new bundle ID com.tendiemaker.app) next to your previous TendieMaker.",
+          "minOSVersion" : "17.0",
+          "size" : 108613970,
+          "version" : "1.1.2"
+        },
+        {
+          "date" : "2026-11-28",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/tendiemaker\/releases\/download\/v1.1.1\/TendieMaker-1.1.1.ipa",
+          "localizedDescription" : "Maintenance update.",
+          "minOSVersion" : "17.0",
+          "size" : 108153656,
+          "version" : "1.1.1"
+        },
+        {
+          "date" : "2026-11-26",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/tendiemaker\/releases\/download\/v1.1.0\/TendieMaker-1.1.0.ipa",
+          "localizedDescription" : "Edit Before You Build: Looks, Adjust and Text baked in, new Edit view with live phone-frame preview, flash zoom fixed, built-in tunnel + Clean Old Descriptors.",
+          "minOSVersion" : "17.0",
+          "size" : 107773313,
+          "version" : "1.1.0"
+        },
+        {
+          "date" : "2026-11-20",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/tendiemaker\/releases\/download\/v1.0.11\/TendieMaker-1.0.11.ipa",
+          "localizedDescription" : "New Viewer: import folders, ZIPs and multiple files right in the app, multi-select delete, in-place playback, and bug fixes.",
+          "minOSVersion" : "17.0",
+          "size" : 6152820,
+          "version" : "1.0.11"
+        },
+        {
+          "date" : "2026-11-19",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/tendiemaker\/releases\/download\/v1.0.10\/TendieMaker-1.0.10.ipa",
+          "localizedDescription" : "More by MikeBuilds card in About.",
+          "minOSVersion" : "17.0",
+          "size" : 5997865,
+          "version" : "1.0.10"
+        },
+        {
+          "date" : "2026-10-30",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/tendiemaker\/releases\/download\/v1.0.9\/TendieMaker-1.0.9.ipa",
+          "localizedDescription" : "App icon fix.",
+          "minOSVersion" : "17.0",
+          "size" : 3697748,
+          "version" : "1.0.9"
+        },
+        {
+          "date" : "2026-10-28",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/tendiemaker\/releases\/download\/v1.0.8\/TendieMaker-1.0.8.ipa",
+          "localizedDescription" : "Real preview, playback speed, and Files import.",
+          "minOSVersion" : "17.0",
+          "size" : 3721599,
+          "version" : "1.0.8"
+        }
+      ]
     },
     {
-      "name": "Layers",
-      "bundleIdentifier": "com.mikevillarroel.layers",
-      "developerName": "MikeBuilds",
-      "subtitle": "Layers 1.0.7 — icon borders, dock tint and depth shadows in your wallpaper",
-      "localizedDescription": "Bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid positions - home screen customization, no jailbreak. Ships as an unsigned IPA - sign it with BuildBox, ESign, SideStore or AltStore. Free with a donate button.",
-      "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/layers.png",
-      "tintColor": "#7D5CFF",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "1.0.7",
-          "date": "2026-11-28",
-          "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
-          "size": 4141702,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Maintenance update."
-        },
-        {
-          "version": "1.0.6",
-          "date": "2026-11-28",
-          "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.6/Layers-1.0.6.ipa",
-          "size": 4136499,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Maintenance update."
-        },
-        {
-          "version": "1.0.5",
-          "date": "2026-10-27",
-          "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.5/Layers-1.0.5.ipa",
-          "size": 889664,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Effect presets (Soft/Medium/Strong pills for Depth shadow and 3D border); tighter 3D frame and smaller shadows."
-        },
-        {
-          "version": "1.0.4",
-          "date": "2026-10-26",
-          "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.4/Layers-1.0.4.ipa",
-          "size": 889934,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Saved layouts now fully visible and deletable."
-        },
-        {
-          "version": "1.0.3",
-          "date": "2026-10-26",
-          "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.3/Layers-1.0.3.ipa",
-          "size": 888396,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Fixed Export not saving to Photos."
-        },
-        {
-          "version": "1.0.2",
-          "date": "2026-10-23",
-          "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.2/Layers-1.0.2.ipa",
-          "size": 1170494,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Fixed app images not rendering in sideloaded installs."
+      "appPermissions" : {
+        "privacy" : {
+
         }
-      ],
-      "appPermissions": {
-        "privacy": {}
-      }
+      },
+      "bundleIdentifier" : "com.mikevillarroel.layers",
+      "category" : "photo-video",
+      "developerName" : "MikeBuilds",
+      "iconURL" : "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/icons\/layers.png",
+      "localizedDescription" : "Bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid positions - home screen customization, no jailbreak. Ships as an unsigned IPA - sign it with BuildBox, ESign, SideStore or AltStore. Free with a donate button.",
+      "name" : "Layers",
+      "subtitle" : "Layers 1.0.7 — icon borders, dock tint and depth shadows in your wallpaper",
+      "tintColor" : "#7D5CFF",
+      "versions" : [
+        {
+          "date" : "2026-11-28",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/layers\/releases\/download\/v1.0.7\/Layers-1.0.7.ipa",
+          "localizedDescription" : "Maintenance update.",
+          "minOSVersion" : "17.0",
+          "size" : 4141702,
+          "version" : "1.0.7"
+        },
+        {
+          "date" : "2026-11-28",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/layers\/releases\/download\/v1.0.6\/Layers-1.0.6.ipa",
+          "localizedDescription" : "Maintenance update.",
+          "minOSVersion" : "17.0",
+          "size" : 4136499,
+          "version" : "1.0.6"
+        },
+        {
+          "date" : "2026-10-27",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/layers\/releases\/download\/v1.0.5\/Layers-1.0.5.ipa",
+          "localizedDescription" : "Effect presets (Soft\/Medium\/Strong pills for Depth shadow and 3D border); tighter 3D frame and smaller shadows.",
+          "minOSVersion" : "17.0",
+          "size" : 889664,
+          "version" : "1.0.5"
+        },
+        {
+          "date" : "2026-10-26",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/layers\/releases\/download\/v1.0.4\/Layers-1.0.4.ipa",
+          "localizedDescription" : "Saved layouts now fully visible and deletable.",
+          "minOSVersion" : "17.0",
+          "size" : 889934,
+          "version" : "1.0.4"
+        },
+        {
+          "date" : "2026-10-26",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/layers\/releases\/download\/v1.0.3\/Layers-1.0.3.ipa",
+          "localizedDescription" : "Fixed Export not saving to Photos.",
+          "minOSVersion" : "17.0",
+          "size" : 888396,
+          "version" : "1.0.3"
+        },
+        {
+          "date" : "2026-10-23",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/layers\/releases\/download\/v1.0.2\/Layers-1.0.2.ipa",
+          "localizedDescription" : "Fixed app images not rendering in sideloaded installs.",
+          "minOSVersion" : "17.0",
+          "size" : 1170494,
+          "version" : "1.0.2"
+        }
+      ]
     },
     {
-      "name": "BuildBox",
-      "bundleIdentifier": "com.mikevillarroel.buildbox",
-      "developerName": "MikeBuilds",
-      "subtitle": "BuildBox 2.2.0 — compile, sign and install iOS apps from your iPhone",
-      "localizedDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full cycle in one app. It can also import any IPA just to sign it, and inject .deb/.zip tweak packages before signing. Ships as an unsigned IPA. Free with a donate button.",
-      "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
-      "screenshotURLs": [
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/1-welcome.jpg",
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/2-library.jpg",
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/3-sign-log.jpg",
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/4-install-prompt.jpg",
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/5-about.jpg"
-      ],
-      "tintColor": "#2F7CF6",
-      "category": "sideloading",
-      "versions": [
-        {
-          "version": "2.2.0",
-          "date": "2026-12-18",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
-          "size": 28376493,
-          "minOSVersion": "18.0",
-          "localizedDescription": "The biggest BuildBox update yet: rebuilt Sign page, Signing Identity card, Backup & Restore, different-identity warning, versions everywhere (both versions for tweak apps), Repos filter + Community Apps, 12 gradient wallpapers, and new alternate icons including BuildBox Guy, Troll Box Face, Blue Troll Box, Classic and Last Brick. Requires iOS 18+."
-        },
-        {
-          "version": "2.1.9",
-          "date": "2026-11-28",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
-          "size": 27614211,
-          "minOSVersion": "18.0",
-          "localizedDescription": "Maintenance update."
-        },
-        {
-          "version": "2.1.7",
-          "date": "2026-11-07",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.7/BuildBox-2.1.7.ipa",
-          "size": 15942746,
-          "minOSVersion": "18.0",
-          "localizedDescription": "New: set a .tendie as an animated wallpaper inside BuildBox. Catalog buttons refreshed and About updated. Requires iOS 18+."
-        },
-        {
-          "version": "2.1.6",
-          "date": "2026-11-06",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.6/BuildBox-2.1.6.ipa",
-          "size": 15597600,
-          "minOSVersion": "18.0",
-          "localizedDescription": "Fixes a crash when signing large IPAs (like Instagram). BuildBox now appears in the Files app. Requires iOS 18+."
-        },
-        {
-          "version": "2.1.4",
-          "date": "2026-11-02",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.4/BuildBox-2.1.4.ipa",
-          "size": 15595926,
-          "minOSVersion": "18.0",
-          "localizedDescription": "New app icon. Requires iOS 18+."
-        },
-        {
-          "version": "2.1.3",
-          "date": "2026-11-02",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.3/BuildBox-2.1.3.ipa",
-          "size": 15651369,
-          "minOSVersion": "18.0",
-          "localizedDescription": "Icon perfected: the planet of apps blueprint grid redrawn clean - crisp single lines at any size. Button fix: Download and Sign in the Catalog (Featured carousel and app rows) and Install in the Library now respond across the whole button, not just the text. Requires iOS 18+."
-        },
-        {
-          "version": "2.1.2",
-          "date": "2026-11-02",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.2/BuildBox-2.1.2.ipa",
-          "size": 16058860,
-          "minOSVersion": "18.0",
-          "localizedDescription": "Icon refined: the planet of apps now shows its blueprint grid - same artwork, design lines visible at any size. Button fix: Download and Sign in the Catalog (Featured carousel and app rows) and Install in the Library now respond across the whole button, not just the text. Requires iOS 18+."
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-11-02",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.1/BuildBox-2.1.1.ipa",
-          "size": 15298848,
-          "minOSVersion": "18.0",
-          "localizedDescription": "New official icon - the planet of apps, designed by Miguel. Change any app's icon in Sign (Files or Photos) and inject .deb/.zip tweak packages on-device before signing. Signed apps show a profile-expiry countdown; share unsigned IPAs from the Catalog; Clear Cache in Settings. Open With fixed for .ipa files. Languages: English, Espanol and Arabic with full RTL layout. Requires iOS 18+."
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-10-26",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.0/BuildBox-2.1.0.ipa",
-          "size": 17956353,
-          "minOSVersion": "18.0",
-          "localizedDescription": "Catalog-first redesign (Catalog home tab, Sources as a sheet, restyled Signed tab), signing fixed (release apps open again, catalog signing no longer closes the app), Catalog refresh, Clear All logs, matching page titles; requires iOS 18+."
-        },
-        {
-          "version": "2.0.3",
-          "date": "2026-10-23",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.0.3/BuildBox-2.0.3.ipa",
-          "size": 17783283,
-          "minOSVersion": "17.0",
-          "localizedDescription": "New Sources + Add App tabs, reworked Sign tab (certificate page, collapsible App Info, pinned Signature/Install), real-signature Install check, frosted tab bar and a pro About."
-        },
-        {
-          "version": "2.0.2",
-          "date": "2026-10-23",
-          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.0.2/BuildBox-2.0.2.ipa",
-          "size": 17523169,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Tweak package injection (.deb/.zip) at sign time, sign reliability fixes, Library Install button and Copy Log improvements."
+      "appPermissions" : {
+        "privacy" : {
+
         }
+      },
+      "bundleIdentifier" : "com.mikevillarroel.buildbox",
+      "category" : "sideloading",
+      "developerName" : "MikeBuilds",
+      "iconURL" : "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/icons\/buildbox.png",
+      "localizedDescription" : "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full cycle in one app. It can also import any IPA just to sign it, and inject .deb\/.zip tweak packages before signing. Ships as an unsigned IPA. Free with a donate button.",
+      "name" : "BuildBox",
+      "screenshotURLs" : [
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/buildbox\/1-welcome.jpg",
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/buildbox\/2-library.jpg",
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/buildbox\/3-sign-log.jpg",
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/buildbox\/4-install-prompt.jpg",
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/buildbox\/5-about.jpg"
       ],
-      "appPermissions": {
-        "privacy": {}
-      }
+      "subtitle" : "BuildBox 2.2.0 — compile, sign and install iOS apps from your iPhone",
+      "tintColor" : "#2F7CF6",
+      "versions" : [
+        {
+          "date" : "2026-12-18",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/buildbox-ios\/releases\/download\/v2.2.0\/BuildBox-2.2.0.ipa",
+          "localizedDescription" : "The biggest BuildBox update yet: rebuilt Sign page, Signing Identity card, Backup & Restore, different-identity warning, versions everywhere (both versions for tweak apps), Repos filter + Community Apps, 12 gradient wallpapers, and new alternate icons including BuildBox Guy, Troll Box Face, Blue Troll Box, Classic and Last Brick. Requires iOS 18+.",
+          "minOSVersion" : "18.0",
+          "size" : 28376493,
+          "version" : "2.2.0"
+        },
+        {
+          "date" : "2026-11-28",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/buildbox-ios\/releases\/download\/v2.1.9\/BuildBox-2.1.9.ipa",
+          "localizedDescription" : "Maintenance update.",
+          "minOSVersion" : "18.0",
+          "size" : 27614211,
+          "version" : "2.1.9"
+        },
+        {
+          "date" : "2026-11-07",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/buildbox-ios\/releases\/download\/v2.1.7\/BuildBox-2.1.7.ipa",
+          "localizedDescription" : "New: set a .tendie as an animated wallpaper inside BuildBox. Catalog buttons refreshed and About updated. Requires iOS 18+.",
+          "minOSVersion" : "18.0",
+          "size" : 15942746,
+          "version" : "2.1.7"
+        },
+        {
+          "date" : "2026-11-06",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/buildbox-ios\/releases\/download\/v2.1.6\/BuildBox-2.1.6.ipa",
+          "localizedDescription" : "Fixes a crash when signing large IPAs (like Instagram). BuildBox now appears in the Files app. Requires iOS 18+.",
+          "minOSVersion" : "18.0",
+          "size" : 15597600,
+          "version" : "2.1.6"
+        },
+        {
+          "date" : "2026-11-02",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/buildbox-ios\/releases\/download\/v2.1.4\/BuildBox-2.1.4.ipa",
+          "localizedDescription" : "New app icon. Requires iOS 18+.",
+          "minOSVersion" : "18.0",
+          "size" : 15595926,
+          "version" : "2.1.4"
+        },
+        {
+          "date" : "2026-11-02",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/buildbox-ios\/releases\/download\/v2.1.3\/BuildBox-2.1.3.ipa",
+          "localizedDescription" : "Icon perfected: the planet of apps blueprint grid redrawn clean - crisp single lines at any size. Button fix: Download and Sign in the Catalog (Featured carousel and app rows) and Install in the Library now respond across the whole button, not just the text. Requires iOS 18+.",
+          "minOSVersion" : "18.0",
+          "size" : 15651369,
+          "version" : "2.1.3"
+        },
+        {
+          "date" : "2026-11-02",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/buildbox-ios\/releases\/download\/v2.1.2\/BuildBox-2.1.2.ipa",
+          "localizedDescription" : "Icon refined: the planet of apps now shows its blueprint grid - same artwork, design lines visible at any size. Button fix: Download and Sign in the Catalog (Featured carousel and app rows) and Install in the Library now respond across the whole button, not just the text. Requires iOS 18+.",
+          "minOSVersion" : "18.0",
+          "size" : 16058860,
+          "version" : "2.1.2"
+        },
+        {
+          "date" : "2026-11-02",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/buildbox-ios\/releases\/download\/v2.1.1\/BuildBox-2.1.1.ipa",
+          "localizedDescription" : "New official icon - the planet of apps, designed by Miguel. Change any app's icon in Sign (Files or Photos) and inject .deb\/.zip tweak packages on-device before signing. Signed apps show a profile-expiry countdown; share unsigned IPAs from the Catalog; Clear Cache in Settings. Open With fixed for .ipa files. Languages: English, Espanol and Arabic with full RTL layout. Requires iOS 18+.",
+          "minOSVersion" : "18.0",
+          "size" : 15298848,
+          "version" : "2.1.1"
+        },
+        {
+          "date" : "2026-10-26",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/buildbox-ios\/releases\/download\/v2.1.0\/BuildBox-2.1.0.ipa",
+          "localizedDescription" : "Catalog-first redesign (Catalog home tab, Sources as a sheet, restyled Signed tab), signing fixed (release apps open again, catalog signing no longer closes the app), Catalog refresh, Clear All logs, matching page titles; requires iOS 18+.",
+          "minOSVersion" : "18.0",
+          "size" : 17956353,
+          "version" : "2.1.0"
+        },
+        {
+          "date" : "2026-10-23",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/buildbox-ios\/releases\/download\/v2.0.3\/BuildBox-2.0.3.ipa",
+          "localizedDescription" : "New Sources + Add App tabs, reworked Sign tab (certificate page, collapsible App Info, pinned Signature\/Install), real-signature Install check, frosted tab bar and a pro About.",
+          "minOSVersion" : "17.0",
+          "size" : 17783283,
+          "version" : "2.0.3"
+        },
+        {
+          "date" : "2026-10-23",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/buildbox-ios\/releases\/download\/v2.0.2\/BuildBox-2.0.2.ipa",
+          "localizedDescription" : "Tweak package injection (.deb\/.zip) at sign time, sign reliability fixes, Library Install button and Copy Log improvements.",
+          "minOSVersion" : "17.0",
+          "size" : 17523169,
+          "version" : "2.0.2"
+        }
+      ]
     },
     {
-      "name": "TunnelBox",
-      "bundleIdentifier": "com.mikevillarroel.tunnelspike",
-      "developerName": "MikeBuilds",
-      "subtitle": "TunnelBox 1.0.8 — loopback tunnel, private server & private DNS",
-      "localizedDescription": "TunnelBox creates your own loopback tunnel right on your iPhone — your phone, talking to itself, no third-party VPN app needed. One tap to start, live probe status, and a clean log you can copy. New in 1.0.8: Private Server shares files between your iPhone and your Mac on the same Wi-Fi through the TunnelBox Files folder, and Private DNS installs an AdGuard DNS profile directly from the app, with Verify Protection to confirm it's working. The tunnel needs a developer-certificate signature to run. Requires iOS 17+.",
-      "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/tunnelbox.png",
-      "screenshotURLs": [
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tunnelbox/1-home-108.jpg",
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tunnelbox/2-private-dns-108.jpg",
-        "https://mikevillarroel.github.io/mikebuilds-source/screenshots/tunnelbox/3-about.jpg"
-      ],
-      "tintColor": "#0A84FF",
-      "category": "sideloading",
-      "versions": [
-        {
-          "version": "1.0.8",
-          "date": "2026-12-21",
-          "downloadURL": "https://github.com/mikevillarroel/tunnelbox/releases/download/v1.0.8/TunnelBox-1.0.8.ipa",
-          "size": 3369190,
-          "minOSVersion": "17.0",
-          "localizedDescription": "1.0.8 adds Private Server — share files between iPhone and Mac on the same Wi-Fi via the TunnelBox Files folder — and Private DNS — install an AdGuard DNS profile directly in the app and check it with Verify Protection. Plus your own loopback tunnel, one tap to start, no third-party VPN needed. The tunnel needs a developer-certificate signature to run."
+      "appPermissions" : {
+        "privacy" : {
+
         }
+      },
+      "bundleIdentifier" : "com.mikevillarroel.tunnelspike",
+      "category" : "sideloading",
+      "developerName" : "MikeBuilds",
+      "iconURL" : "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/icons\/tunnelbox.png",
+      "localizedDescription" : "TunnelBox creates your own loopback tunnel right on your iPhone — your phone, talking to itself, no third-party VPN app needed. One tap to start, live probe status, and a clean log you can copy. New in 1.0.8: Private Server shares files between your iPhone and your Mac on the same Wi-Fi through the TunnelBox Files folder, and Private DNS installs an AdGuard DNS profile directly from the app, with Verify Protection to confirm it's working. The tunnel needs a developer-certificate signature to run. Requires iOS 17+.",
+      "name" : "TunnelBox",
+      "screenshotURLs" : [
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/tunnelbox\/1-home-108.jpg",
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/tunnelbox\/2-private-dns-108.jpg",
+        "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/screenshots\/tunnelbox\/3-about.jpg"
       ],
-      "appPermissions": {
-        "privacy": {}
-      }
+      "subtitle" : "TunnelBox 1.0.8 — loopback tunnel, private server & private DNS",
+      "tintColor" : "#0A84FF",
+      "versions" : [
+        {
+          "date" : "2026-12-21",
+          "downloadURL" : "https:\/\/github.com\/mikevillarroel\/tunnelbox\/releases\/download\/v1.0.8\/TunnelBox-1.0.8.ipa",
+          "localizedDescription" : "1.0.8 adds Private Server — share files between iPhone and Mac on the same Wi-Fi via the TunnelBox Files folder — and Private DNS — install an AdGuard DNS profile directly in the app and check it with Verify Protection. Plus your own loopback tunnel, one tap to start, no third-party VPN needed. The tunnel needs a developer-certificate signature to run.",
+          "minOSVersion" : "17.0",
+          "size" : 3369190,
+          "version" : "1.0.8"
+        }
+      ]
     },
     {
-      "name": "ReGram",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "Fouad Raheb",
-      "subtitle": "ReGram 7.4.1 — the all-in-one tweak for Instagram",
-      "localizedDescription": "The all-in-one tweak for Instagram. Requires a Patreon license; delete the original Instagram before installing.",
-      "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/regram/ig.png",
-      "screenshotURLs": [
-        "https://fouadraheb.com/images/landing/regram/01a-profile-analyzer-dashboard.webp",
-        "https://fouadraheb.com/images/landing/regram/02b-stories-archive-insights.webp",
-        "https://fouadraheb.com/images/landing/regram/03b-profile-tracking-changes.webp",
-        "https://fouadraheb.com/images/landing/regram/09e-media-vault-list.webp",
-        "https://fouadraheb.com/images/landing/regram/11a-downloads-list.webp",
-        "https://fouadraheb.com/images/landing/regram/07b-activity-history-timeline.webp",
-        "https://fouadraheb.com/images/landing/regram/05a-follow-requests-sent.webp",
-        "https://fouadraheb.com/images/landing/regram/16a-reels-limit-usage.webp"
-      ],
-      "tintColor": "#E1306C",
-      "category": "social",
-      "versions": [
-        {
-          "version": "458.0.0",
-          "date": "2026-12-11",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797013022430-nnnv1/com.burbn.instagram_458.0.0_regram_7.4.1_sl.ipa",
-          "size": 401089219,
-          "localizedDescription": "ReGram 7.4.1 — fixed the Mark Seen eye button missing in chats with Instagram's new header (round buttons at the top)."
-        },
-        {
-          "version": "457.0.0",
-          "date": "2026-11-26",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795720947722-4c4dm/com.burbn.instagram_457.0.0_regram_7.2_sl.ipa",
-          "size": 392150615,
-          "localizedDescription": "ReGram 7.2 — bug fixes and compatibility updates for IG 457."
-        },
-        {
-          "version": "456.0.0",
-          "date": "2026-11-18",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795027252741-o31hv/com.burbn.instagram_456.0.0_regram_7.1_sl.ipa",
-          "size": 391506517,
-          "localizedDescription": "ReGram 7.1 — bug fixes and compatibility updates for IG 455 and 456."
-        },
-        {
-          "version": "454.1.0",
-          "date": "2026-11-09",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1794250144993-bnwzh/com.burbn.instagram_454.1.0_regram_7.0.1_sl.ipa",
-          "size": 377517422,
-          "localizedDescription": "ReGram 7.0.1 — sideload: new-feature popups should no longer reset after relaunch, and notifications still show message content — the Fix Emojis & Popups switch is gone, both now work together."
-        },
-        {
-          "version": "452.0.1",
-          "date": "2026-10-20",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1792499222882-2ir1z/com.burbn.instagram_452.0.1_regram_6.5_sl.ipa",
-          "size": 349861239,
-          "localizedDescription": "Bug fixes and compatibility updates for IG 451 and 452."
+      "appPermissions" : {
+        "privacy" : {
+
         }
+      },
+      "bundleIdentifier" : "com.burbn.instagram",
+      "category" : "social",
+      "developerName" : "Fouad Raheb",
+      "iconURL" : "https:\/\/raw.githubusercontent.com\/FouadRaheb\/Watusi-for-WhatsApp\/master\/altstore\/regram\/ig.png",
+      "localizedDescription" : "The all-in-one tweak for Instagram. Requires a Patreon license; delete the original Instagram before installing.",
+      "name" : "ReGram",
+      "screenshotURLs" : [
+        "https:\/\/fouadraheb.com\/images\/landing\/regram\/01a-profile-analyzer-dashboard.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/regram\/02b-stories-archive-insights.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/regram\/03b-profile-tracking-changes.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/regram\/09e-media-vault-list.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/regram\/11a-downloads-list.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/regram\/07b-activity-history-timeline.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/regram\/05a-follow-requests-sent.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/regram\/16a-reels-limit-usage.webp"
       ],
-      "appPermissions": {
-        "privacy": {}
-      }
+      "subtitle" : "ReGram 7.4.1 — the all-in-one tweak for Instagram",
+      "tintColor" : "#E1306C",
+      "versions" : [
+        {
+          "date" : "2026-12-11",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1797013022430-nnnv1\/com.burbn.instagram_458.0.0_regram_7.4.1_sl.ipa",
+          "localizedDescription" : "ReGram 7.4.1 — fixed the Mark Seen eye button missing in chats with Instagram's new header (round buttons at the top).",
+          "size" : 401089219,
+          "version" : "458.0.0"
+        },
+        {
+          "date" : "2026-11-26",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1795720947722-4c4dm\/com.burbn.instagram_457.0.0_regram_7.2_sl.ipa",
+          "localizedDescription" : "ReGram 7.2 — bug fixes and compatibility updates for IG 457.",
+          "size" : 392150615,
+          "version" : "457.0.0"
+        },
+        {
+          "date" : "2026-11-18",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1795027252741-o31hv\/com.burbn.instagram_456.0.0_regram_7.1_sl.ipa",
+          "localizedDescription" : "ReGram 7.1 — bug fixes and compatibility updates for IG 455 and 456.",
+          "size" : 391506517,
+          "version" : "456.0.0"
+        },
+        {
+          "date" : "2026-11-09",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1794250144993-bnwzh\/com.burbn.instagram_454.1.0_regram_7.0.1_sl.ipa",
+          "localizedDescription" : "ReGram 7.0.1 — sideload: new-feature popups should no longer reset after relaunch, and notifications still show message content — the Fix Emojis & Popups switch is gone, both now work together.",
+          "size" : 377517422,
+          "version" : "454.1.0"
+        },
+        {
+          "date" : "2026-10-20",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1792499222882-2ir1z\/com.burbn.instagram_452.0.1_regram_6.5_sl.ipa",
+          "localizedDescription" : "Bug fixes and compatibility updates for IG 451 and 452.",
+          "size" : 349861239,
+          "version" : "452.0.1"
+        }
+      ]
     },
     {
-      "name": "Watusi",
-      "bundleIdentifier": "net.whatsapp.WhatsApp",
-      "developerName": "Fouad Raheb",
-      "subtitle": "Watusi 2.0 — the all-in-one tweak for WhatsApp",
-      "localizedDescription": "The all-in-one tweak for WhatsApp. Delete the original WhatsApp before installing.",
-      "iconURL": "https://raw.githubusercontent.com/FouadRaheb/Watusi-for-WhatsApp/master/altstore/watusi/wa.png",
-      "screenshotURLs": [
-        "https://fouadraheb.com/images/landing/watusi/02b-studio-cutout.webp",
-        "https://fouadraheb.com/images/landing/watusi/05b-call-editor.webp",
-        "https://fouadraheb.com/images/landing/watusi/07a-status-insights.webp",
-        "https://fouadraheb.com/images/landing/watusi/06-message-history.webp",
-        "https://fouadraheb.com/images/landing/watusi/04a-vault-home.webp",
-        "https://fouadraheb.com/images/landing/watusi/08b-online-timeline.webp",
-        "https://fouadraheb.com/images/landing/watusi/11a-quick-controls.webp",
-        "https://fouadraheb.com/images/landing/watusi/12a-updates-list.webp"
-      ],
-      "tintColor": "#075e54",
-      "category": "social",
-      "versions": [
-        {
-          "version": "26.49.75",
-          "date": "2026-12-20",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-ca58r/net.whatsapp.WhatsApp_26.49.75_watusi_2.0_sl.ipa",
-          "size": 213952719,
-          "localizedDescription": "Watusi 2.0 — bug fixes and compatibility updates for 26.49."
-        },
-        {
-          "version": "26.47.74",
-          "date": "2026-12-07",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928953-tha6k/net.whatsapp.WhatsApp_26.47.74_watusi_1.2_sl.ipa",
-          "size": 195830822,
-          "localizedDescription": "Watusi 1.2 — bug fixes and compatibility updates for 26.47."
-        },
-        {
-          "version": "26.46.74",
-          "date": "2026-11-29",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795985432416-q0tuh/net.whatsapp.WhatsApp_26.46.74_watusi_1.1_sl.ipa",
-          "size": 189351491,
-          "localizedDescription": "Watusi 1.1 — new Direct Update (beta, iOS 18+): update a sideloaded Watusi right on your iPhone, no computer or signing app needed. Add your certificate once in Settings › Support › Direct Update, then tap Update on This iPhone when a new version is out. It can also sign your current version again with a renewed certificate."
-        },
-        {
-          "version": "26.46.72",
-          "date": "2026-11-22",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795347552384-ue65s/net.whatsapp.WhatsApp_26.46.72_watusi_1.0.2_sl.ipa",
-          "size": 188823719,
-          "localizedDescription": "Watusi 1.0.2 — bug fixes and compatibility updates for 26.45 and 26.46."
-        },
-        {
-          "version": "26.44.74",
-          "date": "2026-11-13",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1794604781271-xto3e/net.whatsapp.WhatsApp_26.44.74_watusi_1.0.1_sl.ipa",
-          "size": 181648405,
-          "localizedDescription": "Watusi 1.0.1 — online List is back: see who's online now, how long they've been online and their last seen, with its own contacts. Open it from the chats list, a row at its top or a tab."
-        },
-        {
-          "version": "26.44.72",
-          "date": "2026-11-11",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1794443507727-4w53k/net.whatsapp.WhatsApp_26.44.72_watusi_1.0_sl.ipa",
-          "size": 181517277,
-          "localizedDescription": "Watusi 1.0 — the new Watusi: rebuilt from scratch, with Stalky (Updates Tracking), OnlineNotify (Online Activity) and ContactSync (Contact Photos Sync) now included."
-        },
-        {
-          "version": "26.42.77",
-          "date": "2026-11-03",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1793703806341-8o8to/net.whatsapp.WhatsApp_26.42.77_watusi3_1.3.30_sl.ipa",
-          "size": 183329997,
-          "localizedDescription": "Watusi 1.3.30 — bug fixes & support for WhatsApp 26.42."
-        },
-        {
-          "version": "26.41.75",
-          "date": "2026-10-24",
-          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1792830196680-as7xg/net.whatsapp.WhatsApp_26.41.75_watusi3_1.3.28_sl.ipa",
-          "size": 180005083,
-          "localizedDescription": "Watusi 1.3.28 — bug fixes and support for WhatsApp 26.41.X."
+      "appPermissions" : {
+        "privacy" : {
+
         }
+      },
+      "bundleIdentifier" : "net.whatsapp.WhatsApp",
+      "category" : "social",
+      "developerName" : "Fouad Raheb",
+      "iconURL" : "https:\/\/raw.githubusercontent.com\/FouadRaheb\/Watusi-for-WhatsApp\/master\/altstore\/watusi\/wa.png",
+      "localizedDescription" : "The all-in-one tweak for WhatsApp. Delete the original WhatsApp before installing.",
+      "name" : "Watusi",
+      "screenshotURLs" : [
+        "https:\/\/fouadraheb.com\/images\/landing\/watusi\/02b-studio-cutout.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/watusi\/05b-call-editor.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/watusi\/07a-status-insights.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/watusi\/06-message-history.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/watusi\/04a-vault-home.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/watusi\/08b-online-timeline.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/watusi\/11a-quick-controls.webp",
+        "https:\/\/fouadraheb.com\/images\/landing\/watusi\/12a-updates-list.webp"
       ],
-      "appPermissions": {
-        "privacy": {}
-      }
+      "subtitle" : "Watusi 2.0 — the all-in-one tweak for WhatsApp",
+      "tintColor" : "#075e54",
+      "versions" : [
+        {
+          "date" : "2026-12-20",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1797786272724-ca58r\/net.whatsapp.WhatsApp_26.49.75_watusi_2.0_sl.ipa",
+          "localizedDescription" : "Watusi 2.0 — bug fixes and compatibility updates for 26.49.",
+          "size" : 213952719,
+          "version" : "26.49.75"
+        },
+        {
+          "date" : "2026-12-07",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1796672928953-tha6k\/net.whatsapp.WhatsApp_26.47.74_watusi_1.2_sl.ipa",
+          "localizedDescription" : "Watusi 1.2 — bug fixes and compatibility updates for 26.47.",
+          "size" : 195830822,
+          "version" : "26.47.74"
+        },
+        {
+          "date" : "2026-11-29",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1795985432416-q0tuh\/net.whatsapp.WhatsApp_26.46.74_watusi_1.1_sl.ipa",
+          "localizedDescription" : "Watusi 1.1 — new Direct Update (beta, iOS 18+): update a sideloaded Watusi right on your iPhone, no computer or signing app needed. Add your certificate once in Settings › Support › Direct Update, then tap Update on This iPhone when a new version is out. It can also sign your current version again with a renewed certificate.",
+          "size" : 189351491,
+          "version" : "26.46.74"
+        },
+        {
+          "date" : "2026-11-22",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1795347552384-ue65s\/net.whatsapp.WhatsApp_26.46.72_watusi_1.0.2_sl.ipa",
+          "localizedDescription" : "Watusi 1.0.2 — bug fixes and compatibility updates for 26.45 and 26.46.",
+          "size" : 188823719,
+          "version" : "26.46.72"
+        },
+        {
+          "date" : "2026-11-13",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1794604781271-xto3e\/net.whatsapp.WhatsApp_26.44.74_watusi_1.0.1_sl.ipa",
+          "localizedDescription" : "Watusi 1.0.1 — online List is back: see who's online now, how long they've been online and their last seen, with its own contacts. Open it from the chats list, a row at its top or a tab.",
+          "size" : 181648405,
+          "version" : "26.44.74"
+        },
+        {
+          "date" : "2026-11-11",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1794443507727-4w53k\/net.whatsapp.WhatsApp_26.44.72_watusi_1.0_sl.ipa",
+          "localizedDescription" : "Watusi 1.0 — the new Watusi: rebuilt from scratch, with Stalky (Updates Tracking), OnlineNotify (Online Activity) and ContactSync (Contact Photos Sync) now included.",
+          "size" : 181517277,
+          "version" : "26.44.72"
+        },
+        {
+          "date" : "2026-11-03",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1793703806341-8o8to\/net.whatsapp.WhatsApp_26.42.77_watusi3_1.3.30_sl.ipa",
+          "localizedDescription" : "Watusi 1.3.30 — bug fixes & support for WhatsApp 26.42.",
+          "size" : 183329997,
+          "version" : "26.42.77"
+        },
+        {
+          "date" : "2026-10-24",
+          "downloadURL" : "https:\/\/fouadraheb.com\/dl\/storage\/ipa\/1792830196680-as7xg\/net.whatsapp.WhatsApp_26.41.75_watusi3_1.3.28_sl.ipa",
+          "localizedDescription" : "Watusi 1.3.28 — bug fixes and support for WhatsApp 26.41.X.",
+          "size" : 180005083,
+          "version" : "26.41.75"
+        }
+      ]
     },
     {
-      "name": "Cercube",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "Cercube",
-      "subtitle": "Cercube 6.8.1 — the all-in-one jailbreak tweak",
-      "localizedDescription": "Cache media for offline playback, use Picture in Picture and background playback, block ads, and customize your app experience. Delete the original YouTube before installing.",
-      "iconURL": "https://cdn.cercube.com/assets/icon.png",
-      "tintColor": "#e62117",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "21.50.4",
-          "date": "2026-12-20",
-          "downloadURL": "https://api.cercube.com/download/sideload/21b852cb",
-          "size": 138204479,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Cercube 6.8.1 — fixes Chromecast discovery and adds support for the latest app update."
-        },
-        {
-          "version": "21.49.5",
-          "date": "2026-12-09",
-          "downloadURL": "https://api.cercube.com/download/sideload/238cac1e",
-          "size": 137381816,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Cercube 6.8.0 — adds a Liquid Glass option for the bottom tab bar."
-        },
-        {
-          "version": "21.46.3",
-          "date": "2026-11-22",
-          "downloadURL": "https://api.cercube.com/download/sideload/d6110d6f",
-          "size": 134627076,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Cercube 6.6.1 — fixes video-card actions and improves scrolling in the Cercube tab."
-        },
-        {
-          "version": "21.44.4",
-          "date": "2026-11-06",
-          "downloadURL": "https://api.cercube.com/download/sideload/e6b9b1b6",
-          "size": 132420684,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Cercube 6.5.0 — adds background caching and improves the cache and player interface."
-        },
-        {
-          "version": "21.40.5",
-          "date": "2026-10-15",
-          "downloadURL": "https://api.cercube.com/download/sideload/b9c5453a",
-          "size": 129654611,
-          "minOSVersion": "17.0",
-          "localizedDescription": "Cercube 6.4.2 — improves the player layout for right-to-left languages."
+      "appPermissions" : {
+        "privacy" : {
+
         }
-      ],
-      "appPermissions": {
-        "privacy": {}
-      }
+      },
+      "bundleIdentifier" : "com.google.ios.youtube",
+      "category" : "entertainment",
+      "developerName" : "Cercube",
+      "iconURL" : "https:\/\/cdn.cercube.com\/assets\/icon.png",
+      "localizedDescription" : "Cache media for offline playback, use Picture in Picture and background playback, block ads, and customize your app experience. Delete the original YouTube before installing.",
+      "name" : "Cercube",
+      "subtitle" : "Cercube 6.8.1 — the all-in-one jailbreak tweak",
+      "tintColor" : "#e62117",
+      "versions" : [
+        {
+          "date" : "2026-12-20",
+          "downloadURL" : "https:\/\/api.cercube.com\/download\/sideload\/21b852cb",
+          "localizedDescription" : "Cercube 6.8.1 — fixes Chromecast discovery and adds support for the latest app update.",
+          "minOSVersion" : "17.0",
+          "size" : 138204479,
+          "version" : "21.50.4"
+        },
+        {
+          "date" : "2026-12-09",
+          "downloadURL" : "https:\/\/api.cercube.com\/download\/sideload\/238cac1e",
+          "localizedDescription" : "Cercube 6.8.0 — adds a Liquid Glass option for the bottom tab bar.",
+          "minOSVersion" : "17.0",
+          "size" : 137381816,
+          "version" : "21.49.5"
+        },
+        {
+          "date" : "2026-11-22",
+          "downloadURL" : "https:\/\/api.cercube.com\/download\/sideload\/d6110d6f",
+          "localizedDescription" : "Cercube 6.6.1 — fixes video-card actions and improves scrolling in the Cercube tab.",
+          "minOSVersion" : "17.0",
+          "size" : 134627076,
+          "version" : "21.46.3"
+        },
+        {
+          "date" : "2026-11-06",
+          "downloadURL" : "https:\/\/api.cercube.com\/download\/sideload\/e6b9b1b6",
+          "localizedDescription" : "Cercube 6.5.0 — adds background caching and improves the cache and player interface.",
+          "minOSVersion" : "17.0",
+          "size" : 132420684,
+          "version" : "21.44.4"
+        },
+        {
+          "date" : "2026-10-15",
+          "downloadURL" : "https:\/\/api.cercube.com\/download\/sideload\/b9c5453a",
+          "localizedDescription" : "Cercube 6.4.2 — improves the player layout for right-to-left languages.",
+          "minOSVersion" : "17.0",
+          "size" : 129654611,
+          "version" : "21.40.5"
+        }
+      ]
     },
     {
-      "name": "Erosion",
-      "bundleIdentifier": "com.jbdotparty.Erosion",
-      "developerName": "jailbreakdotparty",
-      "subtitle": "Erosion 1.0 — iOS customization toolbox",
-      "localizedDescription": "Customization toolbox by jailbreakdotparty. Official release, pulled directly from their GitHub. Read their README before use; an App Group capable signing identity is required.",
-      "iconURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/icons/erosion.png",
-      "tintColor": "#ff6b35",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-08",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
-          "size": 2464766,
-          "minOSVersion": "26.0",
-          "localizedDescription": "Erosion 1.0 — improved file browser, container caching, favorites, proper iPadOS support."
+      "appPermissions" : {
+        "privacy" : {
+
         }
-      ],
-      "appPermissions": {
-        "privacy": {}
-      }
+      },
+      "bundleIdentifier" : "com.jbdotparty.Erosion",
+      "category" : "utilities",
+      "developerName" : "jailbreakdotparty",
+      "iconURL" : "https:\/\/raw.githubusercontent.com\/mikevillarroel\/mikebuilds-source\/main\/icons\/erosion.png",
+      "localizedDescription" : "Customization toolbox by jailbreakdotparty. Official release, pulled directly from their GitHub. Read their README before use; an App Group capable signing identity is required.",
+      "name" : "Erosion",
+      "subtitle" : "Erosion 1.0 — iOS customization toolbox",
+      "tintColor" : "#ff6b35",
+      "versions" : [
+        {
+          "date" : "2026-12-08",
+          "downloadURL" : "https:\/\/github.com\/jailbreakdotparty\/Erosion\/releases\/download\/1.0\/Erosion_v1.0.ipa",
+          "localizedDescription" : "Erosion 1.0 — improved file browser, container caching, favorites, proper iPadOS support.",
+          "minOSVersion" : "26.0",
+          "size" : 2464766,
+          "version" : "1.0"
+        }
+      ]
+    },
+    {
+      "appPermissions" : {
+        "entitlements" : [
+
+        ],
+        "privacy" : {
+
+        }
+      },
+      "bundleIdentifier" : "com.hitori.samae",
+      "category" : "utilities",
+      "developerName" : "mikasa-san",
+      "iconURL" : "https:\/\/raw.githubusercontent.com\/Mikasa-san\/Samae\/main\/Sources\/Assets.xcassets\/AppIcon.appiconset\/AppIcon.png",
+      "localizedDescription" : "Samae is a no-jailbreak customization toolbox for iPhone and iPad on iOS 26–27. Icon themes, wallpapers, status bar, resolution, badges, dialer & passcode themes, a cleaner, Wallet card art, Liquid Glass tweaks, and more — all through a sandbox-escape data layer, with no injection and no re-signing. For learning and research; originals are backed up first.",
+      "name" : "Samae",
+      "subtitle" : "Customize your iPhone — no jailbreak.",
+      "tintColor" : "#C9A227",
+      "versions" : [
+        {
+          "date" : "2026-12-21",
+          "downloadURL" : "https:\/\/github.com\/Mikasa-san\/Samae\/releases\/download\/2.7\/Samae-v2.7.ipa",
+          "localizedDescription" : "• New Phone tool: hidden call options — Raise to Answer, Disable Call Proximity, hide conference calls in Recents, and a CarPlay hardware-interface flag\n• New Settings tool: hidden Settings-app options with clear names (force search on\/off, search indexing, desktop-style navigation bar, section paths in results)\n• Liquid Glass: AquaDuck visual-providers switch to force the glass or non-glass look\n• Dynamic Island state-logging toggle; experimental system-aperture edge-insets and frames fields\n• No more drop-downs in Camera, Phone and Settings — every option shows directly\n• No more reboot prompts — everything applies with a SpringBoard restart\n• Every experimental and diagnostic option renamed to a readable name (no raw key or domain strings)",
+          "minOSVersion" : "26.0",
+          "size" : 6802289,
+          "version" : "2.7"
+        },
+        {
+          "date" : "2026-12-20",
+          "downloadURL" : "https:\/\/github.com\/Mikasa-san\/Samae\/releases\/download\/2.6.2\/Samae-v2.6.2.ipa",
+          "localizedDescription" : "• PosterBoard: fixed wallpapers getting stuck on apply — descriptors that ship Apple suggestion metadata are no longer re-randomized, so the modern Posters provider (com.apple.Posters.CollectionsPosterApp) can resolve them on iOS 26\n• Reset now also clears PosterBoard's render staging, so a device that was already stuck opens normally again after a reset\n• MobileGestalt: toggles now stay on after a reboot — the app reads the live value, so flags that are already active no longer show as off\n• MobileGestalt: fixed several mis-mapped keys (parallax, Siri mode, generative models, model & hardware identifiers)\n• MobileGestalt is now greyed out on iOS 26, where the override isn't reliable across reboots (still available on iOS 27 – 27.3 b1)\n• Liquid Glass: removed keys that did nothing (Outer Refraction, non-assertion disable-all-specular, clear-glass & dock shadow removers); kept the specular-highlight and search-field shadow toggles\n• Disable Liquid Glass and Solarium Fallback are now limited to iOS 26 and hidden on iOS 27, where they cause visual glitches\n• System Tweaks: every remaining toggle now writes to the global preferences domain (no SpringBoard-domain writes) for better iOS 27 compatibility\n• Trimmed the experimental Control Center icon-layout sliders (kept icon font size)\n• Added Armenian — now 13 languages with full parity",
+          "minOSVersion" : "26.0",
+          "size" : 6802289,
+          "version" : "2.6.2"
+        },
+        {
+          "date" : "2026-12-18",
+          "downloadURL" : "https:\/\/github.com\/Mikasa-san\/Samae\/releases\/download\/2.6\/Samae-v2.6.ipa",
+          "localizedDescription" : "• OTA Update blocker: prevents iOS from offering OTA updates (prefs plists + MobileGestalt internal flags on supported iOS)\n• MobileGestalt — major expansion: 35 capability flags (Display, Device, Intelligence, iPadOS, Advanced) including Enable iPadOS UI, Store Demo Mode, Apple Intelligence, Photos Clean Up, Audio Intelligence, HDR Photo Display, Audio Mix, Spatial FaceTime Audio and more\n• MobileGestalt — automatic backup before the first change, with one-tap Restore\n• Region & model picker: switch RegionCode (US\/HK\/JP\/CN\/TW\/UK\/CA) and spoof model identifier + model A-number\n• Liquid Glass: new live preview, iOS 27 compatibility warning, and 5 extra Solarium switches (Disable Liquid Glass, Fallback, Outer Refraction, HDR, build-check)\n• Status bar: new 'Override network type' toggle so renaming the carrier no longer replaces your real 5G\/LTE indicator\n• Screen Time: moves ScreenTimeAgent.plist AND com.apple.ScreenTimeAgent.plist aside to .bak, with in-place Restore\n• New Demo Mode group in System Tweaks (SpringBoard + com.apple.demo-settings keys + MobileGestalt flag) with a visible danger warning\n• Icon Themes: cleaner Theme source editor with a large Load button, pill paste, URL card and quiet 'Reset to default source' link\n• App theming: custom card color \/ opacity now shows behind every row in the Tools list on iOS 26+\n• App Group entitlement wired into both app and widget for reliable MCM class-7 token minting\n• Full parity across all 10 languages",
+          "minOSVersion" : "26.0",
+          "size" : 6802289,
+          "version" : "2.6"
+        },
+        {
+          "date" : "2026-12-17",
+          "downloadURL" : "https:\/\/github.com\/Mikasa-san\/Samae\/releases\/download\/2.4\/Samae.ipa",
+          "localizedDescription" : "• Reliable app names on iOS 27 via the LaunchServices store\n• App icons in App Badges and the Cleaner\n• App themes: icon-matched accents, Light\/Dark, custom card color & transparency, photo background\n• Liquid Glass rebuilt around X with native glass switches and a Floating tab bar toggle\n• Icon Themes: developer credits and a modern source editor\n• Automatic file-access setup; Access moved to Settings\n• System Tweaks: Control Center icon layout (size, weight, offset, scale, alignment)\n• Status bar: renaming the carrier no longer forces 5G\n• Full translations across all 10 languages\n• Faster app-name engine and cleanup",
+          "minOSVersion" : "26.0",
+          "size" : 6802289,
+          "version" : "2.4"
+        }
+      ]
     }
   ],
-  "news": []
+  "description" : "Official source for MikeBuilds apps. Every IPA ships unsigned (Sami-Wali model) - sign it with BuildBox, ESign, SideStore or AltStore. Support: Telegram t.me\/MikeBuildsApp - Discord discord.gg\/vjJ9rZDNsg",
+  "iconURL" : "https:\/\/mikevillarroel.github.io\/mikebuilds-source\/icons\/source.png",
+  "identifier" : "com.mikevillarroel.source",
+  "name" : "MikeBuildsApps",
+  "news" : [
+
+  ],
+  "subtitle" : "Unsigned IPAs by MikeBuilds: BuildBox, TendieMaker, Layers, Decryptonite, TunnelBox",
+  "tintColor" : "#FDAC03",
+  "website" : "https:\/\/github.com\/mikevillarroel"
 }

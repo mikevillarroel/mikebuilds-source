@@ -18,6 +18,14 @@
       "category": "sideloading",
       "versions": [
         {
+          "version": "0.8.44",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/mikevillarroel/decryptonite/releases/download/v0.8.44/Decryptonite-0.8.44.ipa",
+          "size": 76650591,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Built-in tunnel validated on device, Find an app search, Manage Downloads and Decrypted copies, new Settings with 6 icon colors, Export Pairing File, blue icon fix."
+        },
+        {
           "version": "0.8.2",
           "date": "2026-11-28",
           "downloadURL": "https://github.com/mikevillarroel/decryptonite/releases/download/v0.8.2/Decryptonite-0.8.2.ipa",

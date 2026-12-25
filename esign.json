@@ -57,10 +57,10 @@
       "name": "BuildBox",
       "bundleIdentifier": "com.mikevillarroel.buildbox",
       "developerName": "MikeBuilds",
-      "version": "2.2.0",
-      "versionDate": "2026-12-18T09:00:00-05:00",
-      "versionDescription": "The biggest BuildBox update yet: rebuilt Sign page, Signing Identity card, Backup & Restore, different-identity warning, versions everywhere (both versions for tweak apps), Repos filter + Community Apps, 12 gradient wallpapers, and new alternate icons including BuildBox Guy, Troll Box Face, Blue Troll Box, Classic and Last Brick. Requires iOS 18+.",
-      "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
+      "version": "2.2.1",
+      "versionDate": "2026-12-25T16:15:00-05:00",
+      "versionDescription": "URGENT: install server certificate expired, installs stopped. Now on our own install domain, installs work again. Plus new Compact mode (Normal | Compact, Featured Animated in Compact), Sources in Settings, scroll fixed. Requires iOS 18+.",
+      "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.2.1.ipa",
       "localizedDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full cycle in one app. It can also import any IPA just to sign it, and inject .deb/.zip tweak packages before signing. Ships as an unsigned IPA. Free with a donate button.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
       "screenshotURLs": [
@@ -71,7 +71,7 @@
         "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/5-about.jpg"
       ],
       "tintColor": "2F7CF6",
-      "size": 28376493,
+      "size": 29566630,
       "type": 1
     },
     {

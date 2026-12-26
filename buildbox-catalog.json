@@ -10,9 +10,17 @@
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/decryptonite.png",
       "localizedDescription": "Decryptonite downloads the apps you already bought on the App Store and decrypts them right on your iPhone — no computer needed. Sign in with your Apple ID, pick an app from your own library, tap Decrypt, and get a clean IPA you actually own. Requires your Apple ID with purchased apps, a pairing file, and iOS 17+. Public beta.",
       "name": "Decryptonite",
-      "subtitle": "Decryptonite 0.8.2 — download your purchased apps and decrypt them on your iPhone",
+      "subtitle": "Decryptonite 0.8.44 — download your purchased apps and decrypt them on your iPhone",
       "tintColor": "#178E52",
       "versions": [
+        {
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/mikevillarroel/decryptonite/releases/download/v0.8.44/Decryptonite-0.8.44.ipa",
+          "localizedDescription": "Built-in tunnel, Find an app search, Manage Downloads/Decrypted, new Settings with 6 icon colors, Export Pairing File. Free — don't pay for VIP on any service.",
+          "minOSVersion": "17.0",
+          "size": 76650591,
+          "version": "0.8.44"
+        },
         {
           "date": "2026-11-28",
           "downloadURL": "https://github.com/mikevillarroel/decryptonite/releases/download/v0.8.2/Decryptonite-0.8.2.ipa",

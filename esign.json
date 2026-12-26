@@ -57,10 +57,10 @@
       "name": "BuildBox",
       "bundleIdentifier": "com.mikevillarroel.buildbox",
       "developerName": "MikeBuilds",
-      "version": "2.2.1",
-      "versionDate": "2026-12-25T16:15:00-05:00",
-      "versionDescription": "URGENT: install server certificate expired, installs stopped. Now on our own install domain, installs work again. Plus new Compact mode (Normal | Compact, Featured Animated in Compact), Sources in Settings, scroll fixed. Requires iOS 18+.",
-      "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.2.1.ipa",
+      "version": "2.3.0",
+      "versionDate": "2026-12-26T18:45:00-05:00",
+      "versionDescription": "BuildBox 2.3.0 — new notifications bell (announcements, app updates, certificate & profile expiry warnings), grouped glass panels in Catalog, Signed and Sign, category chips inside the app margins, a description under every setting, Featured carousel centering + Compact auto-scroll fixes, and hare/tortoise/snail speed icons. Requires iOS 18+.",
+      "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.3.0.ipa",
       "localizedDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full cycle in one app. It can also import any IPA just to sign it, and inject .deb/.zip tweak packages before signing. Ships as an unsigned IPA. Free with a donate button.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
       "screenshotURLs": [
@@ -71,7 +71,7 @@
         "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/5-about.jpg"
       ],
       "tintColor": "2F7CF6",
-      "size": 29566630,
+      "size": 29946650,
       "type": 1
     },
     {

@@ -201,7 +201,7 @@
       "bundleIdentifier": "com.mikevillarroel.buildbox",
       "developerName": "MikeBuilds",
       "subtitle": "Compile, sign and install iOS apps from your iPhone",
-      "localizedDescription": "URGENT: install server certificate expired, installs stopped. Now on our own install domain, installs work again. Plus new Compact mode (Normal | Compact, Featured Animated in Compact), Sources in Settings, scroll fixed. Requires iOS 18+.",
+      "localizedDescription": "BuildBox 2.3.0 — new notifications bell (announcements, app updates, certificate & profile expiry warnings), grouped glass panels in Catalog, Signed and Sign, category chips inside the app margins, a description under every setting, Featured carousel centering + Compact auto-scroll fixes, and hare/tortoise/snail speed icons. Requires iOS 18+.",
       "iconURL": "https://mikevillarroel.github.io/mikebuilds-source/icons/buildbox.png",
       "screenshotURLs": [
         "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/1-welcome.jpg",
@@ -213,6 +213,14 @@
       "tintColor": "#2F7CF6",
       "category": "sideloading",
       "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-26",
+          "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.3.0.ipa",
+          "size": 29946650,
+          "minOSVersion": "18.0",
+          "localizedDescription": "BuildBox 2.3.0 — new notifications bell (announcements, app updates, certificate & profile expiry warnings), grouped glass panels in Catalog, Signed and Sign, category chips inside the app margins, a description under every setting, Featured carousel centering + Compact auto-scroll fixes, and hare/tortoise/snail speed icons. Requires iOS 18+."
+        },
         {
           "version": "2.2.1",
           "date": "2026-12-25",

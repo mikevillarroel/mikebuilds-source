@@ -206,9 +206,17 @@
         "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/4-install-prompt.jpg",
         "https://mikevillarroel.github.io/mikebuilds-source/screenshots/buildbox/5-about.jpg"
       ],
-      "subtitle": "BuildBox 2.2.0 — compile, sign and install iOS apps from your iPhone",
+      "subtitle": "BuildBox 2.3.0 — compile, sign and install iOS apps from your iPhone",
       "tintColor": "#2F7CF6",
       "versions": [
+        {
+          "date": "2026-12-26",
+          "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.3.0.ipa",
+          "localizedDescription": "BuildBox 2.3.0 — new notifications bell (announcements, app updates, certificate & profile expiry warnings), grouped glass panels in Catalog, Signed and Sign, category chips inside the app margins, a description under every setting, Featured carousel centering + Compact auto-scroll fixes, and hare/tortoise/snail speed icons. Requires iOS 18+.",
+          "minOSVersion": "18.0",
+          "size": 29946650,
+          "version": "2.3.0"
+        },
         {
           "date": "2026-12-25",
           "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.2.1.ipa",

@@ -588,6 +588,30 @@
       "tintColor": "#C9A227",
       "versions": [
         {
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+          "localizedDescription": "• Automatic Terminus fallback. On iOS 27.0–27.2.1 (builds 24A/24B), if Terminus fails to open, Samae now switches to hotd0g/blobswap file access and Splork’s legacy MobileGestalt cache token automatically in the same process. A fresh launch tries Terminus again. No relaunch or reinstall is required to use the fallback.\n• One effective route everywhere. File grants, direct I/O, UIKit/CSStore, MobileGestalt, TwitterGlass, Settings, and Test Access now all follow the active route instead of retrying Terminus on every operation.\n• Better diagnostics. A failed Terminus run is recorded in Session Log with the automatic switch to hotd0g/Splork. Settings → Access → Test Access retries Terminus, then probes the hotd0g carrier, XPC connection, Splork token, and representative system paths.\n• Carrier fallback. If automatic hotd0g carrier discovery also fails, Settings → Access falls back to the On My iPhone folder picker instead of showing Terminus-only guidance.\n• Faster local and CI builds. The new `scripts/build-ipa.sh` reuses DerivedData with incremental Swift compilation, disables the index store, skips dSYM generation by default, and ad-hoc signs the widget and app with their entitlements before packaging. GitHub Actions uses the same script and caches DerivedData between runs. The first cold build still compiles everything.",
+          "minOSVersion": "26.0",
+          "size": 17634007,
+          "version": "3.0.2"
+        },
+        {
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.1/Samae-v3.0.1.ipa",
+          "localizedDescription": "• Installed Wallpapers now resolves the newest versioned PosterBoard snapshot and can save or share the original HEIC files.\n• App Caches shows real app names and icons from the LaunchServices records instead of UUIDs.\n• hotd0g no longer requires the Siri entitlement; the iOS 27.3 App Group limits are documented.\n• The Cloud gallery’s Camlo Official channel loads from the public Camlo wallpaper repository again, alongside CAPlayground, Nugget, and the built-in landscapes.\n• The new Wallpapers, Studio, Cloud, and Settings screens are fully translated across all 13 languages.\n• Automatic access — Terminus runs automatically on iOS 27.0–27.2.1 (24A/24B), including full file access and the MobileGestalt cache with no carrier folder. iOS 27.3–27.4 beta 1 uses hotd0g with an automatic carrier, while iOS 26 keeps hotd0g/blobswap and Splork.\n• A rebuilt wallpaper suite — Samae Studio’s new layout brings together Morph & Depth, Video Wallpaper, and Landscape Presets. Cloud adds Camlo Official, CAPlayground, Nugget, and Apple collections; Import supports packs, videos, and custom feeds; Vault previews and shares packs.\n• Installed Wallpapers — a device gallery for Lock Screen and Home Screen snapshots, plus the newest `versions/<N>` copies of `Original.heic` and `portrait-layer_background.HEIC`. Images can be saved to Photos, downloaded, or shared.",
+          "minOSVersion": "26.0",
+          "size": 17784926,
+          "version": "3.0.1"
+        },
+        {
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+          "localizedDescription": "",
+          "minOSVersion": "26.0",
+          "size": 8638961,
+          "version": "2.7.1"
+        },
+        {
           "date": "2026-12-21",
           "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
           "localizedDescription": "• New Phone tool: hidden call options — Raise to Answer, Disable Call Proximity, hide conference calls in Recents, and a CarPlay hardware-interface flag\n• New Settings tool: hidden Settings-app options with clear names (force search on/off, search indexing, desktop-style navigation bar, section paths in results)\n• Liquid Glass: AquaDuck visual-providers switch to force the glass or non-glass look\n• Dynamic Island state-logging toggle; experimental system-aperture edge-insets and frames fields\n• No more drop-downs in Camera, Phone and Settings — every option shows directly\n• No more reboot prompts — everything applies with a SpringBoard restart\n• Every experimental and diagnostic option renamed to a readable name (no raw key or domain strings)",

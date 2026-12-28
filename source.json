@@ -18,6 +18,14 @@
       "category": "sideloading",
       "versions": [
         {
+          "version": "0.8.64",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/mikevillarroel/decryptonite/releases/download/v0.8.64/Decryptonite-0.8.64.ipa",
+          "size": 74641423,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Sign-in fixed (Apple changed sign-in Dec 25; correct passwords were rejected), Pairing/Tunnel/Wi-Fi cards redesigned, JIT Open Tunnel, app icons in Downloads/Decrypted, helper waiting screen."
+        },
+        {
           "version": "0.8.55",
           "date": "2026-12-26",
           "downloadURL": "https://github.com/mikevillarroel/decryptonite/releases/download/v0.8.55/Decryptonite-0.8.55.ipa",

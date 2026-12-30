@@ -562,22 +562,45 @@
       "appPermissions": {
         "privacy": {}
       },
-      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
       "category": "utilities",
-      "developerName": "jailbreakdotparty",
-      "iconURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/icons/erosion.png",
-      "localizedDescription": "Customization toolbox by jailbreakdotparty. Official release, pulled directly from their GitHub. Read their README before use; an App Group capable signing identity is required.",
-      "name": "Erosion",
-      "subtitle": "Erosion 1.0 — iOS customization toolbox",
-      "tintColor": "#ff6b35",
+      "developerName": "kolbicz",
+      "iconURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/icons/cyanide.png",
+      "localizedDescription": "Cyanide Terminus customization toolbox for iOS 27 by kolbicz. Official release, pulled directly from their GitHub and auto-updated with every new release. Early beta: read their README before use and back up anything important first.",
+      "name": "Cyanide",
+      "subtitle": "Cyanide 2.0.10 — iOS 27 customization toolbox",
+      "tintColor": "#01adc2",
       "versions": [
         {
-          "date": "2026-12-08",
-          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
-          "localizedDescription": "Erosion 1.0 — improved file browser, container caching, favorites, proper iPadOS support.",
-          "minOSVersion": "26.0",
-          "size": 2464766,
-          "version": "1.0"
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-8/Cyanide-2.0.10-beta8.ipa",
+          "localizedDescription": "Cyanide 2.0.10 — Beta 8 stops the restarts and heat live tweaks caused in Beta 7, adds Cylinder page effects and a faster SnowBoard Lite.",
+          "minOSVersion": "17.0",
+          "size": 8261975,
+          "version": "2.0.10"
+        }
+      ]
+    },
+    {
+      "appPermissions": {
+        "privacy": {}
+      },
+      "bundleIdentifier": "com.roooot.lara",
+      "category": "utilities",
+      "developerName": "Ping-2o",
+      "iconURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/icons/lara.png",
+      "localizedDescription": "lara-f2 customization toolbox for iOS 27 by Ping-2o, forked from rooootdev's lara. Official release, pulled directly from their GitHub and auto-updated with every new release. Read their README before use.",
+      "name": "Lara",
+      "subtitle": "Lara 2.0.4 — iOS 27 customization toolbox",
+      "tintColor": "#e103fe",
+      "versions": [
+        {
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
+          "localizedDescription": "Lara 2.0.4 — MTE aned panic fix (socket default + pipe-count mitigation).",
+          "minOSVersion": "16.0",
+          "size": 15668370,
+          "version": "2.0.4"
         }
       ]
     },

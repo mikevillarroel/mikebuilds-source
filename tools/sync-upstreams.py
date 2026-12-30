@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Auto-sync BuildBox's internal catalog (buildbox-catalog.json) from the
-official upstream AltStore sources of its third-party apps.
+official upstreams of its third-party apps: AltStore sources for
+Cercube/ReGram/Watusi, GitHub releases for Cyanide/Lara (added
+2026-12-30 at Miguel's request, replacing Erosion in Featured).
 
 Why: the catalog used to be updated by hand, so entries went stale
 (e.g. Cercube sat at 6.4.2 / YouTube base 21.40.5 while Majd's source
@@ -81,6 +83,27 @@ MAPPINGS = [
         "bundle": "net.whatsapp.WhatsApp",
         "upstream_url": "https://source.fouadraheb.com/",
         "upstream_name": "Watusi",
+    },
+]
+
+# Catalog app -> official GitHub repo whose releases carry the IPA.
+# Miguel wants ALWAYS the latest release, so prereleases count too
+# (Cyanide-terminus publishes only prereleases): the newest published
+# non-draft release with an .ipa asset wins, by published_at.
+# Catalog version = dotted version parsed from the asset filename
+# (Cyanide-2.0.10-beta8.ipa -> 2.0.10, matching its
+# CFBundleShortVersionString), else from the tag
+# (v2.0.4-terminus -> 2.0.4), else the bare tag.
+GITHUB_MAPPINGS = [
+    {
+        "catalog_name": "Cyanide",
+        "bundle": "com.zeroxjf.ios-cyanide1",
+        "repo": "kolbicz/Cyanide-terminus",
+    },
+    {
+        "catalog_name": "Lara",
+        "bundle": "com.roooot.lara",
+        "repo": "Ping-2o/lara-f2",
     },
 ]
 
@@ -185,6 +208,130 @@ def find_app(apps, bundle, name):
         ).lower() == name.lower():
             return app
     return None
+
+
+def github_latest_release(repo):
+    """Newest published non-draft release with an .ipa asset (prereleases
+    included), or None. Returns (release, ipa_asset)."""
+    url = f"https://api.github.com/repos/{repo}/releases?per_page=20"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "BuildBox-Catalog-Sync/1.0",
+            "Accept": "application/vnd.github+json",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        releases = json.loads(resp.read().decode("utf-8"))
+    best = None
+    for rel in releases:
+        if rel.get("draft") or not rel.get("published_at"):
+            continue
+        ipas = [
+            a for a in rel.get("assets", [])
+            if a.get("name", "").lower().endswith(".ipa")
+        ]
+        if not ipas:
+            continue
+        if best is None or rel["published_at"] > best[0]["published_at"]:
+            best = (rel, ipas[0])
+    return best
+
+
+def github_version(release, asset):
+    """Dotted version from asset filename, else tag, else bare tag."""
+    for text in (asset.get("name", ""), release.get("tag_name", "")):
+        m = re.search(r"(\d+\.\d+(?:\.\d+)?)", text)
+        if m:
+            return m.group(1)
+    return (release.get("tag_name") or "").lstrip("v")
+
+
+def github_summary(app_name, version, release):
+    """Catalog-style one-liner from the release body: first real prose
+    line (headings, quotes, tables and badge lines skipped)."""
+    for line in (release.get("body") or "").splitlines():
+        line = line.strip()
+        if not line or line[0] in "#>|" or line.startswith("!["):
+            continue
+        line = re.sub(r"^[-•*]\s*", "", line)
+        line = line.replace("**", "").replace("`", "").strip()
+        if len(line) < 15:
+            continue
+        if len(line) > 220:
+            line = line[:217].rsplit(" ", 1)[0] + "…"
+        line = line[0].lower() + line[1:]
+        if not line.endswith((".", "!", "?", "…")):
+            line += "."
+        return f"{app_name} {version} — {line}"
+    name = (release.get("name") or "").strip()
+    return name or f"{app_name} {version}"
+
+
+def sync_github(catalog, apply):
+    """Sync GITHUB_MAPPINGS. Returns (changed, error)."""
+    changed = False
+    for mapping in GITHUB_MAPPINGS:
+        label = mapping["catalog_name"]
+        if mapping["bundle"] in OWN_BUNDLES:
+            print(f"{label}: SKIPPED (own app, protected)")
+            continue
+        cat_app = find_app(catalog.get("apps", []), mapping["bundle"], label)
+        if cat_app is None:
+            print(f"{label}: WARNING - not found in catalog, skipped")
+            continue
+        try:
+            found = github_latest_release(mapping["repo"])
+        except Exception as e:
+            print(f"ERROR: cannot fetch GitHub releases {mapping['repo']}: {e}")
+            return changed, True
+        if not found:
+            print(f"{label}: WARNING - no release with .ipa in {mapping['repo']}, skipped")
+            continue
+        release, asset = found
+        version = github_version(release, asset)
+        date = iso_date(release["published_at"])
+        url = asset["browser_download_url"]
+        cat_versions = cat_app.get("versions") or []
+        current = cat_versions[0] if cat_versions else {}
+        if url == current.get("downloadURL"):
+            print(f"{label}: up to date ({current.get('version')})")
+            continue
+        # Newest published wins; never go backwards in time. A same-day
+        # re-release (different URL, same date) still counts as newer —
+        # after applying, the URL matches, so it cannot loop.
+        if current.get("date") and date < current["date"]:
+            print(
+                f"{label}: WARNING - latest release {version} ({date}) is "
+                f"OLDER than catalog {current.get('version')} "
+                f"({current['date']}), skipped"
+            )
+            continue
+        # Field order matches the catalog's existing version entries.
+        entry = {}
+        entry["date"] = date
+        entry["downloadURL"] = url
+        entry["localizedDescription"] = github_summary(label, version, release)
+        if current.get("minOSVersion"):
+            entry["minOSVersion"] = current["minOSVersion"]
+        entry["size"] = asset["size"]
+        entry["version"] = version
+        verb = "updated" if apply else "UPDATE AVAILABLE"
+        print(
+            f"UPDATE {label}: {current.get('version', '(none)')} -> "
+            f"{version} ({date}) [{verb}]"
+        )
+        if apply:
+            if cat_versions and version == current.get("version"):
+                cat_app["versions"][0] = entry
+            else:
+                cat_app.setdefault("versions", []).insert(0, entry)
+            want_sub = desired_subtitle(
+                cat_app["name"], cat_app.get("subtitle"), version
+            )
+            cat_app["subtitle"] = want_sub
+            changed = True
+    return changed, False
 
 
 def main():
@@ -298,6 +445,11 @@ def main():
             else:
                 cat_app.setdefault("versions", []).insert(0, entry)
             changed = True
+
+    gh_changed, gh_error = sync_github(catalog, apply)
+    changed = changed or gh_changed
+    if gh_error:
+        return 1
 
     if apply and changed:
         out = json.dumps(catalog, indent=2, ensure_ascii=False) + "\n"

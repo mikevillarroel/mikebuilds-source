@@ -568,9 +568,17 @@
       "iconURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/icons/cyanide.png",
       "localizedDescription": "Cyanide Terminus customization toolbox for iOS 27 by kolbicz. Official release, pulled directly from their GitHub and auto-updated with every new release. Early beta: read their README before use and back up anything important first.",
       "name": "Cyanide",
-      "subtitle": "Cyanide 2.0.10 — iOS 27 customization toolbox",
+      "subtitle": "Cyanide 2.0.11 — iOS 27 customization toolbox",
       "tintColor": "#01adc2",
       "versions": [
+        {
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
+          "localizedDescription": "Cyanide 2.0.11 — beta 9 lets many more iPads try Cyanide in Experimental mode and should bring tweaks to the iPhone 12 models on iOS 27.0. It can also hide the home bar and replace the system font until you restart.",
+          "minOSVersion": "17.0",
+          "size": 8383492,
+          "version": "2.0.11"
+        },
         {
           "date": "2026-12-30",
           "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-8/Cyanide-2.0.10-beta8.ipa",

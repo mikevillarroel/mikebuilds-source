@@ -568,9 +568,17 @@
       "iconURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/icons/cyanide.png",
       "localizedDescription": "Cyanide Terminus customization toolbox for iOS 27 by kolbicz. Official release, pulled directly from their GitHub and auto-updated with every new release. Early beta: read their README before use and back up anything important first.",
       "name": "Cyanide",
-      "subtitle": "Cyanide 2.0.13 — iOS 27 customization toolbox",
+      "subtitle": "Cyanide 2.0.14 — iOS 27 customization toolbox",
       "tintColor": "#01adc2",
       "versions": [
+        {
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa",
+          "localizedDescription": "Cyanide 2.0.14 — beta 12 brings Control Center buttons that work without opening Cyanide, 120 Hz in apps and on the Home Screen, folders without glass, a Dock in your own color, and a rotation lock for landscape. Changing a tweak's…",
+          "minOSVersion": "17.0",
+          "size": 8547986,
+          "version": "2.0.14"
+        },
         {
           "date": "2027-01-01",
           "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12-dynamic-diag/Cyanide-2.0.13-beta12-dynamic-diag.ipa",
@@ -607,9 +615,17 @@
       "iconURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/icons/lara.png",
       "localizedDescription": "lara-f2 customization toolbox for iOS 27 by Ping-2o, forked from rooootdev's lara. Official release, pulled directly from their GitHub and auto-updated with every new release. Read their README before use.",
       "name": "Lara",
-      "subtitle": "Lara 2.0.4 — iOS 27 customization toolbox",
+      "subtitle": "Lara 2.1.2 — iOS 27 customization toolbox",
       "tintColor": "#e103fe",
       "versions": [
+        {
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.1.2/lara-f2.ipa",
+          "localizedDescription": "Lara 2.1.2 — full release on main (not a pre-release). Version 2.1.2, build 55.",
+          "minOSVersion": "16.0",
+          "size": 16266414,
+          "version": "2.1.2"
+        },
         {
           "date": "2026-12-28",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
